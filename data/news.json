@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T01:54:40.847Z",
-  "updatedAt": "2026-12-01T01:54:40.847Z",
+  "generatedAt": "2026-12-02T10:46:49.291Z",
+  "updatedAt": "2026-12-02T10:46:49.291Z",
   "catalogCount": 618,
   "refreshHours": 12,
   "games": {
@@ -28,13 +28,29 @@
     },
     "stardew-valley": {
       "query": "(\"Stardew Valley\" OR \"스타듀 밸리\") when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMiggFBVV95cUxOS3FqMlh5aWdyNGEzOHlkaVRpTXlJUGx2YkF5T2tTa3BoMWtmeHRSQUFxSHFQY0Y3cUxuSUpGa1V4amxTVVJY",
+          "type": "event",
+          "title": "스타듀 밸리 개발자, 신규 업데이트 1.7 티저 공개 : 게임",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3FqMlh5aWdyNGEzOHlkaVRpTXlJUGx2YkF5T2tTa3BoMWtmeHRSQUFxSHFQY0Y3cUxuSUpGa1V4amxTVVJYN0U1T2ZGZ0hIYUVUVVhWalhTN3hCRGo4YW1LZ0JqT3UtTVVUVUgzQk1LSklWRDFITXIyYXlzdEx5T3BB?oc=5",
+          "source": "헝그리앱",
+          "publishedAt": "2026-12-02T03:31:31.000Z"
+        },
+        {
+          "id": "CBMiggFBVV95cUxQMnNQc1MtV2FCMXk1TE96d0xLNkpTdGJRX3Z5S3VqeW43aVdNbzlkN0pDWkFIc01UUXpXU05ZdXJEQU5vZWF2",
+          "type": "news",
+          "title": "ConcernedApe가 공개한 스타듀 밸리 1.7의 새 이미지에 온갖 추측이 쏟아지고 있다 : 게임",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMnNQc1MtV2FCMXk1TE96d0xLNkpTdGJRX3Z5S3VqeW43aVdNbzlkN0pDWkFIc01UUXpXU05ZdXJEQU5vZWF2NllwRElYclhKU1JLcVBNaEppMWNxWmVnaDl5ekhNNDNwZ2ROdnU1bktSRms5YXptNkQ2TnpzRUdRdkpB?oc=5",
+          "source": "헝그리앱",
+          "publishedAt": "2026-12-01T11:32:29.000Z"
+        },
         {
           "id": "CBMigAJBVV95cUxOMGxRQmRldDdjSzRzU1FxRFRwRHFOOGM5UzJCSUR6a1N5YVJxZjl3RTNJR01zTXJWSzhKTXd0VWNNRTBKTzh5",
           "type": "news",
@@ -76,20 +92,12 @@
           "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNX1h0dGthS09nTDdkN1RCS0NZck02TGFWYnZCQzZsam5FMkJjOEtsRVRuY0NPM3JheDVYSlhibG9xWVQ1UldsQ3BrbS1xNTFjT2ZqS1lyZHlYWFlSVnN4d2JIN0lKWFBEZkZnekk1bjBXU3YwV3c3Z0RackpHY0I1bXpfQnRSQ1JlTmFfU2ZVVl9Dei1lcnllU3RSSm9DQmllREFST1p5ejRxMkNmbXBGbXBLLU9JS0I5QjRPVGcwY0tFcTloT3Z3M21rMHdERGVfRTE5RWVvb0phM2V6ZWtMeTlMTkx3QWFjM29nY0N3RmY4SDN4Vmc?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-03T08:00:00.000Z"
-        },
-        {
-          "id": "CBMirgFBVV95cUxOd0hDRVhlNEpoWG42Y0pobjU0QUJVdVEtT0dOdmpOM2VwZUxXcktTOXpFYjNOcjVyWXNmWmE1YmRYcFhNNXlJ",
-          "type": "event",
-          "title": "Stardew Valley 1.7: 이번 달 출시되는 아늑한 농장 시뮬레이션 업데이트",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOd0hDRVhlNEpoWG42Y0pobjU0QUJVdVEtT0dOdmpOM2VwZUxXcktTOXpFYjNOcjVyWXNmWmE1YmRYcFhNNXlJUFpaUEVJaUROWnQ4SmNVR2pQM3djZFNkekhhSU5sOFNHLU5wclhhcDhwWHNNU0RYbm45S051TzVDcHllV1l6U3J2dm12eFFwelpDbHRGY282X2REb0prZU85OXduYlUzR21MTUtWN3c?oc=5",
-          "source": "quasa.io",
-          "publishedAt": "2026-11-02T08:00:00.000Z"
         }
       ]
     },
     "elden-ring": {
       "query": "(\"ELDEN RING\" OR \"엘든 링\") when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -103,14 +111,6 @@
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnA5OTREQXVzYUVQSGdscjIyUHlCU1JjazJSaHlqLUxSUWJKbWR6cDBSU0taSlgzZVZCWXhDREp6RDRLeTU5LWlvUFBodDgxNWh2bHhJNUl6WXZndEV1OFNvRjRfWGxZTklycUN5MlFVS0kwaXFnOFRpYjEzbzlMLVZR?oc=5",
           "source": "헝그리앱",
           "publishedAt": "2026-11-30T11:35:07.000Z"
-        },
-        {
-          "id": "CBMicEFVX3lxTFA0V3VHNzc5UlZnT0tIRkZTRkI5QVJndzBUb2lwVHJ4OGtqdC1TRmdFR0F6a3ZjRFNYM2hHTzRwd2h0X1I3UU90",
-          "type": "news",
-          "title": "엘든 링 PS5 리뷰: 오픈 월드 액션 RPG의 새로운 기준과 직구 가치",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0V3VHNzc5UlZnT0tIRkZTRkI5QVJndzBUb2lwVHJ4OGtqdC1TRmdFR0F6a3ZjRFNYM2hHTzRwd2h0X1I3UU90X2V5UFFVYUhOSG5xazlaSUloX0pkWjNmaC1iN3cwZWNkNUd6ZmlhM18?oc=5",
-          "source": "Dosya Haber",
-          "publishedAt": "2026-11-29T09:25:52.000Z"
         },
         {
           "id": "CBMickFVX3lxTFBFRF85VjlmNFFQWW9ZSXFLY1JNV3RoLTBYTnRWNjBpVHdwbG1Wb21kVWhwZ1FndFdWLWw4eTdVSUVjSFlUcDQ3",
@@ -137,6 +137,14 @@
           "publishedAt": "2026-11-09T08:10:09.921Z",
           "thumbnail": "https://i.ytimg.com/vi/YMf8oJzVDP0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD1smVOc1TqqzxqCRbSMB7zg1-e8w",
           "relativeTime": "3주 전"
+        },
+        {
+          "id": "CBMiyAJBVV95cUxQSEtEU3N0aHE3S25kdlZ3RjZoS1FtRVVud2xYQ0hrLWNKZldQdzFwc0VNMk1VMXN6QWFrWDFGNG1NSFJYWGNv",
+          "type": "news",
+          "title": "Soulframe은 소울라이크일까? Elden Ring과 너무 닮아 보이는 이유",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQSEtEU3N0aHE3S25kdlZ3RjZoS1FtRVVud2xYQ0hrLWNKZldQdzFwc0VNMk1VMXN6QWFrWDFGNG1NSFJYWGNvQk5iSHFELVBLajNKT0pnTXQ3eVRfVVZQUFpNUWJHWVpjVlF2RG9CVHI4cEtxWmNWN3JBR2hKaEpXdGxBWE1qbU9rNERMYWRKMFBlU19oTUkyVURyQWZhbk10WXNZVzlJV21aSkdyemUxcm1rcDFLTS1TR2NIbDA0akdmLWZBZkgyOHFYMjhXYndFbGNwYnVZaGVXUVUyVGg1OFVSemxTc3hGTnEtNUtBc2lvQnprUndnV0p1WkhrMGZwSXktbTUxbDFXWTFybFhWWXhWVHBMV1E4RWxaNDdiTHlEQlYyM04tNGVaWmFxb1BMTHFuYmxGXzdNczVtRnZEVzc2Y3M5bEJi?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-09T08:00:00.000Z"
         },
         {
           "id": "CBMimgJBVV95cUxOWmJvSHpsVFJRNnNqZEhIaEVaOUxjd2JEa2ZDelUtU3dweWpHcEFEbzMwYzFBVkRualBYaGMxcW9nY3RlaW5O",
@@ -189,7 +197,7 @@
     },
     "zelda-tears-of-the-kingdom": {
       "query": "(\"The Legend of Zelda: Tears of the Kingdom\" OR \"Zelda: Tears of the Kingdom\" OR \"Tears of the Kingdom\" OR \"젤다의 전설 왕국의 눈물\" OR \"왕국의 눈물\") when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -202,7 +210,7 @@
           "title": "The Legend of Zelda: Tears of the Kingdom: 뉴스",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10SGRtS1R3QnhFd01TeXRKNHhJdkNOdFpyT29iY0pqYUppRWVOcHcyR1dTVGZDSm1vWWhndFhyaDNjOGN6TDV3WGY5S1RfNVdIS2xkcEhFb2lGWktEaVItNFpHZDlyTG83UHJoZklB?oc=5",
           "source": "games.gg",
-          "publishedAt": "2026-11-21T13:00:53.000Z"
+          "publishedAt": "2026-11-21T08:00:00.000Z"
         },
         {
           "id": "CBMiVkFVX3lxTE80NzhfOG5hNFBIS0d4clNnVUI3bWNiOU1HWWNoUTYyM1lLMUszYlhzRkFhSmtfVXlzSHQ3NlJwaHVoYlc4X0M0",
@@ -234,11 +242,11 @@
     },
     "brawl-stars": {
       "query": "(\"Brawl Stars\" OR \"브롤스타즈\" OR \"브롤 스타즈\") when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -268,6 +276,14 @@
           "relativeTime": "6일 전"
         },
         {
+          "id": "CBMibEFVX3lxTFBUMlBoTks0aGVORERyY0I2cnNESWY0WEJvMG9paFdSSVo1dzJTQkpIX040Tkd1dzN0U2NhQzNKQ2JURk9KalNY",
+          "type": "news",
+          "title": "브롤스타즈 글로벌 e스포츠, 8년 만에 한국으로…2027 브롤컵 국내 개최 확정",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUMlBoTks0aGVORERyY0I2cnNESWY0WEJvMG9paFdSSVo1dzJTQkpIX040Tkd1dzN0U2NhQzNKQ2JURk9KalNYR01SM1R4d1NKS0xMSy1wZkx3TldnY2FVbmx4UmJnaUFlc1l3Yw?oc=5",
+          "source": "뉴스탭",
+          "publishedAt": "2026-11-23T08:00:00.000Z"
+        },
+        {
           "id": "CBMibkFVX3lxTE12UXNRZi1XanBHS2ktdHRPQVhpT3E4c25hZzA0Sm1yR2VhWWdoZGxsRjVKX3MxOGFJNzlaVzgwb0dxM3ZBQzNa",
           "type": "news",
           "title": "브롤스타즈, 8년 만에 한국서 글로벌 e스포츠 개최…2027년 ‘브롤컵’ 열린다",
@@ -284,14 +300,6 @@
           "publishedAt": "2026-11-23T01:25:29.000Z"
         },
         {
-          "id": "CBMibEFVX3lxTFBUMlBoTks0aGVORERyY0I2cnNESWY0WEJvMG9paFdSSVo1dzJTQkpIX040Tkd1dzN0U2NhQzNKQ2JURk9KalNY",
-          "type": "news",
-          "title": "브롤스타즈 글로벌 e스포츠, 8년 만에 한국으로…2027 브롤컵 국내 개최 확정",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUMlBoTks0aGVORERyY0I2cnNESWY0WEJvMG9paFdSSVo1dzJTQkpIX040Tkd1dzN0U2NhQzNKQ2JURk9KalNYR01SM1R4d1NKS0xMSy1wZkx3TldnY2FVbmx4UmJnaUFlc1l3Yw?oc=5",
-          "source": "뉴스탭",
-          "publishedAt": "2026-11-23T00:00:01.000Z"
-        },
-        {
           "id": "CBMiVkFVX3lxTE12azRURXB0UC1fSTZIVUxVcjlCVjlDWW5jRi1KTTB4aWhKT0lRY1l1SXFjR2xkdF8wa1dtUVk2UjUtMlozS3VO",
           "type": "news",
           "title": "사천 초등생 45명이 개인 스마트폰으로 브롤스타즈 겨뤘다…15개 팀 결승 3판 2선승제",
@@ -300,20 +308,20 @@
           "publishedAt": "2026-11-22T11:29:00.000Z"
         },
         {
-          "id": "CBMickFVX3lxTE05dld6X0w0V2tGQ1prbGMxV240ZV9xQXRxVnBKUTZHWkxPZFZoalFXTThsZkRrdWxMRjBWaGp2TFV2MGRpRGNZ",
-          "type": "event",
-          "title": "사천시청소년수련관, 2026년 청소년 e-스포츠대회 초등부 브롤스타즈 성료",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05dld6X0w0V2tGQ1prbGMxV240ZV9xQXRxVnBKUTZHWkxPZFZoalFXTThsZkRrdWxMRjBWaGp2TFV2MGRpRGNZNC14QkJYSWUwY3pRaFVhQTZlVXM5Mmd1UWd4aWRlZzBuWUMyZ3N4RG5CZw?oc=5",
-          "source": "웹이코노미",
-          "publishedAt": "2026-11-22T09:36:22.000Z"
-        },
-        {
           "id": "CBMickFVX3lxTFBwOXg0WGVLN0FkSWozc0RpNDdnRGQ1bS03V2I0LTVlSElUd2o1U0ZPT2M3Y0FPanJzemg0YkdraHJMa2tZOEQy",
           "type": "event",
           "title": "사천시청소년수련관, ‘2026년 청소년 e-스포츠대회’ 초등부 브롤스타즈 성료",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwOXg0WGVLN0FkSWozc0RpNDdnRGQ1bS03V2I0LTVlSElUd2o1U0ZPT2M3Y0FPanJzemg0YkdraHJMa2tZOEQyNmR4YTVlUWgyb3FOTGxMaW05NklLSGxVNVJkSTIyYUR4eDlGNHFZVG5MQQ?oc=5",
           "source": "경남뉴스투데이",
           "publishedAt": "2026-11-22T02:11:10.000Z"
+        },
+        {
+          "id": "CBMinAFBVV95cUxPOGZKdXVkOWtlVDJRMDA3V202ZjBKX25FcHlKTmNhTEZ6OWxzTW5lVWFMQ01NSXo4M0FNanZabEdaTjRid0Ry",
+          "type": "news",
+          "title": "ZETA DIVISION과 브롤스타즈 컬래버레이션 상품, 11월 20일부터 도쿄에서 판매",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOGZKdXVkOWtlVDJRMDA3V202ZjBKX25FcHlKTmNhTEZ6OWxzTW5lVWFMQ01NSXo4M0FNanZabEdaTjRid0RySlVhWkNndEhPTDJTc3NjcmsyX0ZYM0loNDVCTERMUHR0eXE4RHdMZjFFQnpuMFFHNmNCT0JhYXFSV2ZxT0FKd0hTR3lwRVNYMHRuQjA1OFZZTFJPNC0?oc=5",
+          "source": "www.haveagood-holiday.com",
+          "publishedAt": "2026-11-16T08:00:00.000Z"
         }
       ]
     },
@@ -362,7 +370,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -422,7 +430,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -460,7 +468,7 @@
       "fetchedAt": "2026-12-01T01:54:40.847Z",
       "status": "partial-cache",
       "sources": {
-        "news": true,
+        "news": false,
         "youtube": false
       },
       "items": [
@@ -514,11 +522,11 @@
     },
     "cyberpunk-2077": {
       "query": "\"Cyberpunk 2077\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -564,6 +572,14 @@
           "publishedAt": "2026-11-12T08:00:00.000Z"
         },
         {
+          "id": "CBMi6gFBVV95cUxPRkJBcXdxZU1kd25rd3hJdGU5dnctZHY2N2lweE5RdS1SU0dSMVhTYldua1RpczI2QTdiTTRRZjliUHVBSU1H",
+          "type": "news",
+          "title": "GTA 6 사전 예약 969만 건 기록, Cyberpunk 2077 넘어서",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRkJBcXdxZU1kd25rd3hJdGU5dnctZHY2N2lweE5RdS1SU0dSMVhTYldua1RpczI2QTdiTTRRZjliUHVBSU1HMHlpM0hXQVVkdXdTUkpxVGt4MDFTRTYtWnp0cXZnbi1FVVlLTzNiZXVDci1mdFBVRkVVMkVScFFfajZNYzB6TkJKXzhZY0lKY3B2V1pZbXdMTUJmbGg0UWtzMllSSGxqNmg3a2hJcDRzRXJEX1VsRFlkQldONEUtWW5HUzh3VTc5d3NleUh1TjhCWkhtRWdxenBLZExLOVh3R2RmV3FyUWNodnc?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-10T08:00:00.000Z"
+        },
+        {
           "id": "CBMi9wFBVV95cUxPbFNsOTJ4N05XLVE4ak90aXNKanlyNmlGci1WX3d2NGNxelNYU3c3alZoV0RWUFFoU3oxN1V0WWE3OGUxWlMz",
           "type": "news",
           "title": "GTA 6 사전 예약 771만 장 추정, Cyberpunk 2077 기록 육박",
@@ -580,18 +596,10 @@
           "publishedAt": "2026-11-04T08:00:00.000Z"
         },
         {
-          "id": "CBMiigJBVV95cUxPYUo0YTI4WWM3OC0yb2gxeng4MGJoTVpvY2pVQWI2UEhnLUNlbU5ra1d5R2xlWEVjeVotQ2x0emJaTnc5bHBY",
+          "id": "CBMi6wFBVV95cUxOelhfTjdXbDR0UVdGR192Y1RmTVlWeTNkOXN4QVloak5VYlNrazBxYnBydnFReWFuRzBkLVk1OWptbWNFX2RO",
           "type": "news",
-          "title": "Cyberpunk 2077 최고의 Katana: 추천 무기 및 획득 위치",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYUo0YTI4WWM3OC0yb2gxeng4MGJoTVpvY2pVQWI2UEhnLUNlbU5ra1d5R2xlWEVjeVotQ2x0emJaTnc5bHBYMWZ1b2tXN1hBZHF2WnVNZVA5QVZlMjV1QXo0QmtJczRiWU1GVVZPcjhsc0R6WHZuNEhfUDZ0TGVycUh1eFZZeXlCQkl6WlN5OXJUOE51d200VlBLVlFGRzJQb0hYSkVJc3R4dlhicS1mckJqbWZJSjEwcDBPSG5EWkhfWS1aWEFaX1FLTEhQVkxfWF9LazIyX3NZekFsWHlFZ2xQTVpscDc0Nk1WOS1CSWJSck0wY0k3cXp5TWNUQ1ZHNVZoSTBsY3N0QQ?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-04T08:00:00.000Z"
-        },
-        {
-          "id": "CBMisgJBVV95cUxQV1pGU3dJUTQ3ZkdyS3lubVRmOWRfUEc1dVVMS3VSNU1EckdNa09CRjZFOWVMUk5FcHFKUFJ6YXpiQWZFUWha",
-          "type": "news",
-          "title": "Cyberpunk 2077 최고의 건슬링어 빌드: 추천 특전 및 무기",
-          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQV1pGU3dJUTQ3ZkdyS3lubVRmOWRfUEc1dVVMS3VSNU1EckdNa09CRjZFOWVMUk5FcHFKUFJ6YXpiQWZFUWhabzB0WE5DaWJZa0VkeDFRTUZhREcwZXhvSzZhalFXcVZRRDhFdG43VC1VMTdNN2Y2WDIzdmVfUkRBQkhkQ29VR0lxUk5oZE1OWGEyMVZuY3VJTFZCOGUzQ3NDeUVGUVk1VGZNdzJjaHB3eHFVaXlzRExzeVg1dkx5T1dHMkhKQ1BYdi1pUUV0aXVHVWZadGY2aTlpeHhjYnlOMGRkMWs3ZXlTajhxNFNGSjVmTDhFWDRjblBjeTVVVXpVU1pDWkJVMDFWQzlhYlVyYkp1VE54dVlsV1ZhM2hscXVpdGhBUk13eDdxMEhVNkVid1E?oc=5",
+          "title": "Cyberpunk 2077 Sandevistan 추천 모델 및 획득 위치",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOelhfTjdXbDR0UVdGR192Y1RmTVlWeTNkOXN4QVloak5VYlNrazBxYnBydnFReWFuRzBkLVk1OWptbWNFX2ROLS1UUzYzdkxaX2xUYTBPNWMyckZLQ3JNNWRkT3A2SG1OLUVOV0R4TkxrTi1kZ18zbXdvdDZ1N0ItV25iMmVjVnBxM1FiRW1jMi1rUEtRZW1WdERqNzBFVWdNcjN6TW5WOVlJWF9ieUZraTUtOU90clFEb29acktRaU95b25yblo5dHRSRE1DTlIxWTBocHFGX0N3dDh1UEpFSnNqVGhjcnlCS1Nn?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-03T08:00:00.000Z"
         },
@@ -633,7 +641,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -678,20 +686,20 @@
     },
     "witcher-3": {
       "query": "\"The Witcher 3: Wild Hunt\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
-        "news": false,
-        "youtube": true
+        "news": true,
+        "youtube": false
       },
       "items": [
         {
-          "id": "CBMisAFBVV95cUxNa3Uyc1d0bHlpT3lla3pzZ3djai14aWJDRmY4OUR4M1Mxd19zeXhzOTVsLW5uS1dEUzM0alkybTlyeDBwM2Fu",
-          "type": "event",
-          "title": "에 The Witcher 3 Wild Hunt Remastered 닌텐도 스위치 2용 패치 5.01이 출시되었습니다.",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3Uyc1d0bHlpT3lla3pzZ3djai14aWJDRmY4OUR4M1Mxd19zeXhzOTVsLW5uS1dEUzM0alkybTlyeDBwM2FueHhlM3BGU2xjX0ZoQkkxSV9kZW5nU29XeDY2a0hadW1nanVtNUdvSjNwRE93Z0xYQXR4S21LRUVrR3huNnBxbjAtT3hENjgzNzZ0RGhIWnQ2YUs5dUJwQ1dFMFRvcHh3eEFsMGtSWjlVdA?oc=5",
+          "id": "CBMingFBVV95cUxNZHE4dUxyTEdHdGdDYkc1YWIzanR4bFAwdXprcGRkM3JIZ2VsWHZIRDVnLTFBMVhSWVlOQjBFa1B1RkE0S2hT",
+          "type": "video",
+          "title": "The Witcher 3: Wild Hunt - 고품질 영상 및 분석",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHE4dUxyTEdHdGdDYkc1YWIzanR4bFAwdXprcGRkM3JIZ2VsWHZIRDVnLTFBMVhSWVlOQjBFa1B1RkE0S2hTdXpfdTNlbjB3Wks0VlpHMkZkbURmblRKWnNJaGoyVk1hRDVMZlBDZ3Z3emRaQ1NRUXp5bXEzZU9idW9pQWpaVXV3ZU1NdDR2Tl9iZzhhVWUySXdtZVB5UQ?oc=5",
           "source": "GameGPU",
-          "publishedAt": "2026-10-19T07:00:00.000Z"
+          "publishedAt": "2026-12-01T01:01:02.000Z"
         },
         {
           "id": "youtube-OlmuIckOX0c",
@@ -707,7 +715,7 @@
     },
     "red-dead-redemption-2": {
       "query": "\"Red Dead Redemption 2\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -791,13 +799,21 @@
     },
     "minecraft": {
       "query": "\"Minecraft\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
+        {
+          "id": "CBMiwAFBVV95cUxNSHJoNGViSEdtMmZRVE1hMG5SeHRrb0dHVmdJRU14M21hQXkwUmpGcDBTa2ZXbXpLc2pfUG9zQUZialJQMl9i",
+          "type": "event",
+          "title": "Minecraft Dungeons II DLC The Humblers Awaken 출시일 정보 안내",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHJoNGViSEdtMmZRVE1hMG5SeHRrb0dHVmdJRU14M21hQXkwUmpGcDBTa2ZXbXpLc2pfUG9zQUZialJQMl9id09QSTdnTW9VcmJiUVNDRGFrZlEwOHNXTUhvR3ExZkRtUVhKeThvRXloUlB1SHBDLUxMR3pRRDBqV2JRcTREU0tBdFp1MUxBNnZfa1BpZU5ZakpCMVJITjdVR3RRcmNwemc2Um5ZeDlqbXhYek0tZFdmUjJTeWhLUlo?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-12-02T07:13:58.000Z"
+        },
         {
           "id": "youtube-sseKJuraVxQ",
           "type": "video",
@@ -809,6 +825,22 @@
           "relativeTime": "11시간 전"
         },
         {
+          "id": "CBMimwJBVV95cUxNaG9URTc1bkd6RkZVSGNBa3psTjdibGRKc3NaZWRJaG1QZWF6MEU5YzhORmRUdGpWaXhwMHJNQjNQV1Bnc2RD",
+          "type": "news",
+          "title": "Minecraft Dungeons 2 가이드: 크로스플레이 설정 방법",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNaG9URTc1bkd6RkZVSGNBa3psTjdibGRKc3NaZWRJaG1QZWF6MEU5YzhORmRUdGpWaXhwMHJNQjNQV1Bnc2RDellDajdKUTBGX1REelRVRV9JaHpROXhKTFRDMnotYnZvODM2TXd6TFZEaWtsQ2dWWWN6QXF6U3k2cjV5MnVTanowX0hVdHFjTVlwNlFMZE5yLU4wYWF3VTVwU1lTc1Q5MEVLQmpGVFVDeEN1RHFCR3JYb2U3ZGI3WUFjWmdmUlV3Q0lXN0syTFlvN3pnVmJsV2NoRTN5MTd6VDIwOXZOTEc3T0xwenAyVGY4NDl1WjBQdFRMeTl0UmRNUmgxSnA3d09PY1BjOVZGdEJMMTVldXFfclow?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-26T18:47:47.000Z"
+        },
+        {
+          "id": "CBMi8wFBVV95cUxQZmtRTEVHQ3FOYWJ0NVNmRnhTb3h5anA2X0xhbGZQRHBSRnc4LU56VG03Q0h3dnZkZTRfOW1hVFFBTmppdmxJ",
+          "type": "news",
+          "title": "Minecraft Dungeons 2 가이드: 5가지 Cape 획득 방법",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZmtRTEVHQ3FOYWJ0NVNmRnhTb3h5anA2X0xhbGZQRHBSRnc4LU56VG03Q0h3dnZkZTRfOW1hVFFBTmppdmxJMTZmN3Via1diWXdwRFF4b29OcFhXZ2xiczJob2owWVZ0NXdyS2RkZ3M4ZFBKcW53OUZQZm50RUFqS3pyZGhrVGVpRURzQy1CcVF5N0N4ODdfZTNEWF9UYXdKNHdOWnR3TFFaZ1ZNajV2MFhaZTB1UjA0YS1uWGE1RnJCcDhmalZhQnZHX3RGRXg4TUp6SktndW8ySURtTXlmNkV2dE1KeHVybDc1M1V1Q0Rja2c?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-26T18:47:38.000Z"
+        },
+        {
           "id": "CBMidEFVX3lxTE1xNGZvVk1sRWJhalNCZks4MVhtTTZ0R19zSTRFaVFQYVZ3ajVPYmw3WXQ0TUU1QzZ0TVM1VkFJR3NZbkdBc0Rj",
           "type": "news",
           "title": "Minecraft Preview 26.70.26 Changelog",
@@ -817,12 +849,12 @@
           "publishedAt": "2026-11-17T08:00:00.000Z"
         },
         {
-          "id": "CBMiS0FVX3lxTFA0OUV4ZmdsUmhPakRGR0hwZXJiMDRabFQ3ZF9WRzdJYy1hcFFlY2FGa3NhU09yQWtWX1Z6WDFxR09rWGNNMjZV",
+          "id": "CBMisgJBVV95cUxQN0ZlakNJYU04R0l6ZjF1QVJ6WkVvMEJVZWZWY3Z5dnpjMEdacnFIckR2WTRuVTRsWmFHX3podjZpTXJFdmFX",
           "type": "news",
-          "title": "Minecraft 속 AI 에이전트 50개, 문명 건설 대신 생존과 관료주의에 빠지다",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0OUV4ZmdsUmhPakRGR0hwZXJiMDRabFQ3ZF9WRzdJYy1hcFFlY2FGa3NhU09yQWtWX1Z6WDFxR09rWGNNMjZVekxXTQ?oc=5",
-          "source": "GeekNews",
-          "publishedAt": "2026-11-02T08:00:00.000Z"
+          "title": "Minecraft의 2027년 첫 드롭, 되돌아오는 투척용 디스크 추가",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQN0ZlakNJYU04R0l6ZjF1QVJ6WkVvMEJVZWZWY3Z5dnpjMEdacnFIckR2WTRuVTRsWmFHX3podjZpTXJFdmFXc2s4b0JrU2Q3ajlwZWdyX2doVW1ndHhVTEREMEhsREJRRWplblhXeW5iMFhVWUFKY1V2M3BOc3ZFV1VxWUNtemxWMThTNllkTDdQZnNvUDFCRW1FUlFFTTBsMjB5VEYtRzV3dEZkeG84bHJjUlBnV0NUeF9CRkY0dlBkV3EyRWVGTUIyWFVpNUcwaWtCbk1Kc0I2cFJ2R0lmMFFPY1REaE1pSVRSS2Y0RnhLZHl5aGxneHFVa1hoSWpQbC1hSFl0bU1TVU0xdlVkLU5hbDBqVnE2V1hqc3ZMQzhubnJwajVNTTJ4R2ZaU2lmNFE?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-15T08:00:00.000Z"
         },
         {
           "id": "youtube-8uyVc6yvU9c",
@@ -861,7 +893,7 @@
       "fetchedAt": "2026-12-01T01:54:40.847Z",
       "status": "partial-cache",
       "sources": {
-        "news": true,
+        "news": false,
         "youtube": false
       },
       "items": [
@@ -891,7 +923,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -920,7 +952,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -949,7 +981,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -1033,11 +1065,11 @@
     },
     "slay-the-spire": {
       "query": "\"Slay the Spire\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -1084,7 +1116,7 @@
           "title": "Slay the Spire 2 rolls out major update with Neow relics",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TMGE2ampZejJfcmhtcFB4M2VfTk9SQkNydnFHZm51dnF4MGFpLVNaRWdGQWw5cDhEM0tTWWlTb0ZmekQyUFRZbnp0QW1RN3J6eXpYNkdPS19PdmlS?oc=5",
           "source": "게임메카",
-          "publishedAt": "2026-11-17T08:27:49.000Z"
+          "publishedAt": "2026-11-17T08:00:00.000Z"
         },
         {
           "id": "CBMijgJBVV95cUxQWW1GSnZrV0pPeG1JTmdUVHZkUW1PSXIzSVZQdkZGYWVjWmhmWFRlVmRIQl9IUmoxeE5kdkQ5eUpaTnc3bTlq",
@@ -1134,13 +1166,21 @@
     },
     "helldivers-2": {
       "query": "\"HELLDIVERS 2\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMickFVX3lxTE9jX19va1VsU0N1NEstdXVMa3NVb3RxMVJTbUFiY1VlMHJGdklBRnhIRzNPT2RnbDV1dWNjZWlXeko4OFhJMlk2",
+          "type": "event",
+          "title": "Helldivers 2에서 12월 8일 출시되는 신규 핵심 전쟁 채권, 헬드라이버를 공개합니다",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jX19va1VsU0N1NEstdXVMa3NVb3RxMVJTbUFiY1VlMHJGdklBRnhIRzNPT2RnbDV1dWNjZWlXeko4OFhJMlk2bzJEM29pMHNyQkdnVTZXQnhnSmV6NWNkZHVzZXY2UXlSc2VidHdlUjgtZw?oc=5",
+          "source": "PlayStation",
+          "publishedAt": "2026-12-02T02:34:48.000Z"
+        },
         {
           "id": "youtube--d0L9XENUSI",
           "type": "video",
@@ -1198,14 +1238,6 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pQVRDSXZBQ1VCMVducGNEemt6dHdOeHdZS2o4YTNqemowRGNJMmlzMFF1UndkVkxvdXRwWkJYeVZMdkVVbFpMeV9UZlhNQWY5dkE5ZnhXcEZrVXo5Y0FyQ19FdG5Gcm1CSzZxRFhydVJhUQ?oc=5",
           "source": "PlayStation",
           "publishedAt": "2026-11-04T08:00:00.000Z"
-        },
-        {
-          "id": "CBMi-AFBVV95cUxOcUo2UzYwaE1qSWJTRVRwMGlGNWV6Z2hDQTNHMEgxSTI1Nm5EZk9XajRPZWtUMFFJcWVERUtiQlIya3RGZkpV",
-          "type": "news",
-          "title": "Helldivers 2, 11월 3일 Noxious Terminids 및 동굴 생성 확장 추가",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOcUo2UzYwaE1qSWJTRVRwMGlGNWV6Z2hDQTNHMEgxSTI1Nm5EZk9XajRPZWtUMFFJcWVERUtiQlIya3RGZkpVUDRIUXYzaDJVMzlVX2hobkVNOGdjQU1UV0oxb2hBYjd5N1UtV1M3N1NqclExQVFyZ2xDMTRrdjhtTzlFbjdRNzI4NUkyZldVbUtDM3hkd1Z1UWRvMmVYMzZZaHVDb0xYaUhhRThCdVhpVkt6N2JReE1RTzRFSGRNUVRNYUZYeVlkdENMUGhFQXo3UnEybk5HTVV2ZEp4dm9PRS1YWkJWQUY3M25OYVJwTVI5OGpkc1oxeg?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-04T08:00:00.000Z"
         }
       ]
     },
@@ -1240,7 +1272,7 @@
     },
     "it-takes-two": {
       "query": "\"It Takes Two\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -1269,11 +1301,11 @@
     },
     "dave-the-diver": {
       "query": "\"DAVE THE DIVER\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -1302,7 +1334,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -1354,7 +1386,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -1420,10 +1452,10 @@
     "phasmophobia": {
       "query": "\"Phasmophobia\" when:30d",
       "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "status": "partial-cache",
       "sources": {
-        "news": true,
-        "youtube": true
+        "news": false,
+        "youtube": false
       },
       "items": [
         {
@@ -1618,13 +1650,21 @@
     },
     "league-of-legends": {
       "query": "\"League of Legends\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
+        {
+          "id": "CBMiW0FVX3lxTE5VU1hNTGhMUDdjclBpYXdmQ3Roa3NJZ2YzWEVDdnEzanI2Z2FKSGM3TEhRX3FDYWJGb3AzUzk0ZkNSNTVKWEpT",
+          "type": "news",
+          "title": "League of Legends Nations Cup | Official Rosters & Fan Votes",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VU1hNTGhMUDdjclBpYXdmQ3Roa3NJZ2YzWEVDdnEzanI2Z2FKSGM3TEhRX3FDYWJGb3AzUzk0ZkNSNTVKWEpTNUxfSHdocFFTYWRNdHRyVXBTd2c?oc=5",
+          "source": "Sheep Esports",
+          "publishedAt": "2026-11-29T08:00:00.000Z"
+        },
         {
           "id": "youtube--ql-H5FO7WM",
           "type": "video",
@@ -1649,7 +1689,7 @@
           "title": "League of Legends: Who is Canyon?",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9SZDJqejdxbkZNSnZVN0lCM29STks3SWZoazMwOEQzaDBJbjNuNF93VFRPVnp5SFJUeEkxampIVGVLR3BLVkJCbXN6RWM3eDJlUlo5R2FFWWJiU19aNEtYNkpfNGY4V1h2?oc=5",
           "source": "Sheep Esports",
-          "publishedAt": "2026-11-20T10:00:00.000Z"
+          "publishedAt": "2026-11-20T08:00:00.000Z"
         },
         {
           "id": "CBMi1wFBVV95cUxQZVJ2MXdlOXcxVmtNRGotTDhoYTBsaFZpOVhmN1RoNlM2eEtaNHk2UmxqM20wOXlYRXJucmt4dWw1Q3gybi1t",
@@ -1694,14 +1734,6 @@
           "publishedAt": "2026-11-16T08:00:00.000Z"
         },
         {
-          "id": "CBMiXEFVX3lxTE56Y0MzUHNVWXNLZVhBNWRjNi1MTG1oRl81M21wYWVHZXpIS2tUVC1NSENTMXBPanBwRFVTcDJDUzJSb2pVN001",
-          "type": "event",
-          "title": "Cataclysmic update, League of Legends 'New Dawn' previewed",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56Y0MzUHNVWXNLZVhBNWRjNi1MTG1oRl81M21wYWVHZXpIS2tUVC1NSENTMXBPanBwRFVTcDJDUzJSb2pVN001TVBqdjljM2Zsd3RweU5GUWt2Z3hh?oc=5",
-          "source": "게임메카",
-          "publishedAt": "2026-11-15T08:00:00.000Z"
-        },
-        {
           "id": "CBMilwFBVV95cUxQeTY3RzJEci00azRsREJtUlBoc3RCdmo2YTZCamU4eG1WSzV0UDRjNXhNX2t0UDRFa28ydlZTa18zTmJ0VGF1",
           "type": "event",
           "title": "Riot, 2027년 출시 예정인 대규모 업데이트 ‘League of Legends: New Dawn’ 공개",
@@ -1713,7 +1745,7 @@
     },
     "maplestory": {
       "query": "\"MapleStory\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -1865,7 +1897,7 @@
     },
     "apex-legends": {
       "query": "\"Apex Legends\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -1931,14 +1963,6 @@
           "publishedAt": "2026-11-13T08:00:00.000Z"
         },
         {
-          "id": "CBMiygJBVV95cUxNNFkzVWJMdVFzQ21rUHhJdmROWlNpb1ZTclNVdjZSTzVvdnhSSVR4aDRDeUdkVHAwSThPMHV6ZFo4N24tb09U",
-          "type": "event",
-          "title": "Apex Legends 패치, 드론 제한 시간 만료 시 Crypto 부활 취소 오류 수정",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNNFkzVWJMdVFzQ21rUHhJdmROWlNpb1ZTclNVdjZSTzVvdnhSSVR4aDRDeUdkVHAwSThPMHV6ZFo4N24tb09UaFpTc3BIWUNaM0hCRUhyZm41TjJ4U0VneXFYWUYyM2Z4SFFEV19kV0RzZmpMUjVnZE15VGRlTUhaZVV0emk5a3pPemx4UTdJZXY0RXdqOVFGZXZzdHc0aFV2cGluN1NLcDZCSnRLMWg5amlyU2hVdV9TSklvUDd0WVFPWDZqN1NxRWRYaXh3SkxhWHEwUW91b21KdFAxRnFsOWFRcU1qUFlrUFNTQ0ZqODlJTjFvNnJianlSelBLOU1HSjdLYjFpYW4yOGJHbnpZTlhPcS1Cc1pWUDVDN3g1QXotREFuZk1mTXBPMUlLa1BzcHNWZUsxMFQ0QWJ0cWNGeW0ycEhXSVN2OWc?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-12T08:00:00.000Z"
-        },
-        {
           "id": "CBMiSEFVX3lxTE1Ha1lkazd1RlotRjNvZmVPd25pX1hhdHp2OXlhM1ZoMU1pNjB6VVkwZkNoZFdNdlJmbU1pVTVLbnBHNmlWN3JJ",
           "type": "news",
           "title": "Apex Legends: 가이드 & 뉴스",
@@ -1958,11 +1982,11 @@
     },
     "valorant": {
       "query": "\"VALORANT\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -1972,6 +1996,14 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWGJocm82RF9wRjdBNlN3eVVHZ3NLSHAzM1dtOTVMQldGbDJjNlk3R3JSU09UbjVkTW1PQXZGZURxRFRsQ0l5U00zOVVKYWJzeWRzYVNrTWRyb285WmgzelViNkRtZE1kR2VSUHZINU43czMwMHFUZDgwLVZ1Q1RxT200NWx0WFpmcmt0NmFHa1AwcjZZYUZ1WnV4U3RRdE5vWFFfMGlvSjg4a3lXdWY3RVRBR0JsVjBXY25raHBydXhJQkE3Q243UUdoQWdFWFJV?oc=5",
           "source": "Sheep Esports",
           "publishedAt": "2026-11-19T08:00:00.000Z"
+        },
+        {
+          "id": "CBMiswJBVV95cUxOLTNjaFMyM085WU9ISUFBc3dfYzVqdW5zZEdkakhKMHVkbTNVOXdDbUFuZXloNUliOTk2eUl6S1Nodk52eXd0",
+          "type": "event",
+          "title": "Valorant 13.10 패치 노트, 피해 및 치유 어시스트 규칙 명확화",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOLTNjaFMyM085WU9ISUFBc3dfYzVqdW5zZEdkakhKMHVkbTNVOXdDbUFuZXloNUliOTk2eUl6S1Nodk52eXd0V0s4UmxnZHRodnFfb05aN3F6am1SVF9YbHZnSlZqZ2hFMHc1Z3Z3TElhYXFfajF2UXg1ZUlqXzhLZm9WVU80VWY3Mkh0bTBqX0RLYWtfdUt4RFdwTGlzbFE3aEdsSGE5UkVXMklLS2tSSTBoRzBUTzZtSV9MLTg4dm9nRFZJQ3EybzREaVJWckJDcmpET3N2UlJYUzdQcjNSV0ZCVWo5NGVuZXlncXM1dXZaa294RElSbjZrejk0a25wNmlpT2JybEs2TkZnb2FNbE1GeWtzaEZjbEt6YzMwOHk3SFpTNXRrakdEZmNkZ1pjaE84?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-10T08:00:00.000Z"
         },
         {
           "id": "youtube-q7_ikqZK978",
@@ -1987,7 +2019,7 @@
     },
     "diablo-ii-resurrected": {
       "query": "\"Diablo II: Resurrected\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -2140,7 +2172,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -2161,7 +2193,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -2192,7 +2224,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -2234,7 +2266,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -2305,7 +2337,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -2334,7 +2366,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -2466,7 +2498,7 @@
     },
     "subnautica": {
       "query": "\"Subnautica\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -2507,7 +2539,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -2677,7 +2709,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -2936,7 +2968,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -2983,10 +3015,10 @@
     "pikmin-4": {
       "query": "\"Pikmin 4\" when:30d",
       "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "status": "partial-cache",
       "sources": {
-        "news": true,
-        "youtube": true
+        "news": false,
+        "youtube": false
       },
       "items": [
         {
@@ -3015,7 +3047,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -3241,21 +3273,13 @@
     },
     "god-of-war-2018": {
       "query": "\"God of War\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
-        {
-          "id": "CBMihwFBVV95cUxPVENzM1lWZTFrTnZ4RU05RGI2WlFKdDRlQU5XRW1CUVQwMzNmNTJrT3pScWZqd1dJcVZIVV80bkZPOGFXSnYw",
-          "type": "news",
-          "title": "Deborah Ann Woll, 'God of War' 게임의 Faye 역으로 Prime Video 실사 시리즈 합류",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVENzM1lWZTFrTnZ4RU05RGI2WlFKdDRlQU5XRW1CUVQwMzNmNTJrT3pScWZqd1dJcVZIVV80bkZPOGFXSnYweUo3NzhESjFRanBHSjlxd2RuR3AxRkVUSTItSGREMkp1ZkFDNWlGTkdzN3BFS0hQd0tSd0VKVGZjVldOUDNtUmM?oc=5",
-          "source": "Hypebeast.KR",
-          "publishedAt": "2026-11-25T07:47:06.000Z"
-        },
         {
           "id": "CBMikAJBVV95cUxNa09iRlM3Rk9tbmF2YjJVQ2k1Sng1bXNzQmRKOTc1UThlU0c5SzRpZ0NvR1FtRmIzc1o4VHRocWxTb3ptWDVu",
           "type": "event",
@@ -3294,7 +3318,7 @@
     },
     "arms": {
       "query": "\"ARMS\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -3529,11 +3553,11 @@
     },
     "gran-turismo-7": {
       "query": "\"Gran Turismo 7\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -3553,14 +3577,6 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmdoOEt0WlZnd1oyTDNzbWtTT212V0w3bC05NDlvSHZ0SVhYX2VIWnEtM0J2LUp2WURROU45NWlRTU4zbHFwbm1jcW10VHY0b0NySlBGQldOLVFSZ0lBbHE2LS1GOGtDcE5wUkhUMW9tMlR2alJORVhmMndRYV90dnJWYktrS3NEOXVvNEtYOGRjZ0s5b2dySVByVmNia1U?oc=5",
           "source": "GameGPU",
           "publishedAt": "2026-11-26T11:05:54.000Z"
-        },
-        {
-          "id": "CBMiuAFBVV95cUxOU3ZIRER6ZFR4WDJtVUdlVHNfMEhTZ1dCSFpJYjNLYnVfNDhNVEQzLUs1MHMtMHFvV2thWE9JMDkwcEdMUnlz",
-          "type": "event",
-          "title": "Gran Turismo 7이 DLSS, FSR 및 프레임률 지원을 통해 PC에서 60 FPS로 출시됩니다.",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU3ZIRER6ZFR4WDJtVUdlVHNfMEhTZ1dCSFpJYjNLYnVfNDhNVEQzLUs1MHMtMHFvV2thWE9JMDkwcEdMUnlzei1fSlNuVmZWNTdlc1cwZ19pN0J1c2k0NVduNExFdm8xbnNrWWpFeHJrcEJjY014YWF0MjhHaHFrWlhrclFEZkZ4UU9ieHl4UXNPeGR3Ynh5RzZqMi1oT0NWd2xZYzdHQXZvdHVSTnZtckFBRDAtTHNU?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-11-02T08:00:00.000Z"
         }
       ]
     },
@@ -3611,7 +3627,7 @@
       "fetchedAt": "2026-12-01T01:54:40.847Z",
       "status": "partial-cache",
       "sources": {
-        "news": true,
+        "news": false,
         "youtube": false
       },
       "items": [
@@ -3812,7 +3828,7 @@
       "fetchedAt": "2026-12-01T01:54:40.847Z",
       "status": "partial-cache",
       "sources": {
-        "news": true,
+        "news": false,
         "youtube": false
       },
       "items": [
@@ -3896,7 +3912,7 @@
     },
     "astro-bot": {
       "query": "\"ASTRO BOT\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -3920,14 +3936,6 @@
           "publishedAt": "2026-11-14T08:14:39.360Z",
           "thumbnail": "https://i.ytimg.com/vi/kFfLjK0zLz4/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCrn0k_xAZBfAzSLLIz570ZRh3eYg&usqp=CBQ",
           "relativeTime": "12일 전"
-        },
-        {
-          "id": "CBMinwFBVV95cUxNSUxqaW5wamVMbDZsSmYyMk56YXo3NGNzb3YtVG5DeFdMdl8zbG1qMXBEbXFUcGxRSng0SXlmb1VIVG56Q284",
-          "type": "news",
-          "title": "Astro Bot은 KytyPS5 PS5 에뮬레이터와 RTX 4080을 사용하여 PC에서 실행되었습니다.",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSUxqaW5wamVMbDZsSmYyMk56YXo3NGNzb3YtVG5DeFdMdl8zbG1qMXBEbXFUcGxRSng0SXlmb1VIVG56Q284U1FWbzBxR2tVYVpKaWdtSjR0ODZVNnNLNmlFZ0JCS1ZOTDNvY2VqcG5OZ2MyNVVRb01YVGc2MWFYMGpiYW5IbHc0MlZ5RzltSWFnOEFIV2V1WHBnZWtWT00?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-11-02T08:00:00.000Z"
         }
       ]
     },
@@ -4089,7 +4097,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -4209,11 +4217,11 @@
     },
     "inside": {
       "query": "\"INSIDE\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -4265,6 +4273,14 @@
           "publishedAt": "2026-11-24T01:59:40.041Z",
           "thumbnail": "https://i.ytimg.com/vi/oJAsAXqXJTA/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDNjnNYESv9QyHpcu0m4ti9tyO_wQ",
           "relativeTime": "7일 전"
+        },
+        {
+          "id": "CBMiXEFVX3lxTE96MzFycEswQlNLV0dxVFA1MUpkZ0lmRWpOeEZ3bHlHU3J4Mld1V1N5bnZ6ZGN6NlFyWmxkM3RtOEo4N3V2Q0JR",
+          "type": "news",
+          "title": "New indie game NoroiStation announced, where players hunt anomalies inside a retro console",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96MzFycEswQlNLV0dxVFA1MUpkZ0lmRWpOeEZ3bHlHU3J4Mld1V1N5bnZ6ZGN6NlFyWmxkM3RtOEo4N3V2Q0JRNW94c2dyVnQ0clpSMm80ckM5S2lG?oc=5",
+          "source": "게임메카",
+          "publishedAt": "2026-11-16T08:00:00.000Z"
         },
         {
           "id": "CBMiYkFVX3lxTFBXa1ZDNkQ4VUx2bURrR1luclI2cEdaX2ZkY0tsa3VQeW56bmFXVm9Xcmx1V1R5YWl2X0RLTjd1aEowaXFCWWlG",
@@ -4328,13 +4344,21 @@
     },
     "limbo": {
       "query": "\"LIMBO\" when:30d",
-      "fetchedAt": "2026-11-26T21:27:40.920Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
-        "news": false,
+        "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMiXEFVX3lxTE1tOGtpcnVVbmJ0YmV2TUQ3cC1XaXVaaW44a1pOTUJpRlB0NTloLUl0eElUVGtoWktaT29scVRPbkxaeXlPcExF",
+          "type": "news",
+          "title": "Dark fairytale bullet hell action game 'Dream of Limbo' coming to Steam in March",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tOGtpcnVVbmJ0YmV2TUQ3cC1XaXVaaW44a1pOTUJpRlB0NTloLUl0eElUVGtoWktaT29scVRPbkxaeXlPcExFT1k5ZmNPUlNZUXBlZjFUc1EtR21B?oc=5",
+          "source": "게임메카",
+          "publishedAt": "2026-12-02T05:22:22.000Z"
+        },
         {
           "id": "youtube-KpsTQJcuw0k",
           "type": "video",
@@ -4452,11 +4476,11 @@
     },
     "brotato": {
       "query": "\"Brotato\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -4510,11 +4534,11 @@
     },
     "risk-of-rain-2": {
       "query": "\"Risk of Rain 2\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -4698,7 +4722,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -4796,7 +4820,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -4841,7 +4865,7 @@
     },
     "pubg-battlegrounds": {
       "query": "\"PUBG: BATTLEGROUNDS\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -4867,19 +4891,19 @@
           "publishedAt": "2026-11-17T08:00:00.000Z"
         },
         {
-          "id": "CBMiakFVX3lxTFBsZkVmNHZ0c2ktUy1Fd0FmNTFrMjBKVU1UVktoZzNXSXRGbkhhdkgzbmZLbVN6cGhsVlFjeEp4Z0FVVTh2Mlpv",
-          "type": "news",
-          "title": "KRAFTON PUBG: BATTLEGROUNDS Ends LMG Meta Rotation Early",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsZkVmNHZ0c2ktUy1Fd0FmNTFrMjBKVU1UVktoZzNXSXRGbkhhdkgzbmZLbVN6cGhsVlFjeEp4Z0FVVTh2MlpvVE40UWhGOWRfemZmaTJxd3RXeTlVSmZnZU9yVzY3aE1DRkE?oc=5",
-          "source": "게임뷰",
-          "publishedAt": "2026-11-10T08:00:00.000Z"
-        },
-        {
           "id": "CBMihwJBVV95cUxOT3l4VVVQTjQ0V3VRUVZoamhudGJfZTZnX21IX0tsQktmMW9lUmRpLXFmLW5xeklaX0lPMzhnZmlYSS1yMW5O",
           "type": "event",
           "title": "Krafton, PUBG: Battlegrounds 10주년 대규모 업데이트 계획 발표",
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOT3l4VVVQTjQ0V3VRUVZoamhudGJfZTZnX21IX0tsQktmMW9lUmRpLXFmLW5xeklaX0lPMzhnZmlYSS1yMW5OUjhzVldGbjE1eDFaZVVCYWtjcU1xalI4SHozWEQ5RFRzcXFNaFF6ZDFoc3NtVlFpRU1kTnFPRnExZUVEdWZ3NndCd2J1WnBTVnBxQ3JxeFZjX3B1ellCaWhpdVJ5ZFMyZ1YyOXhxa2tvbnBXSXJPNU1wTFdDZGs1WERveDY0d1E4UEtHUDlzSlVLb0x6S1Y5UE4zUTFPOHNENnJPVHZVYjloN3JzOXE1MnQ0aHB6SlBXeUdrYzRXN24xUGk1cEJhVQ?oc=5",
           "source": "games.gg",
+          "publishedAt": "2026-11-10T08:00:00.000Z"
+        },
+        {
+          "id": "CBMiakFVX3lxTFBsZkVmNHZ0c2ktUy1Fd0FmNTFrMjBKVU1UVktoZzNXSXRGbkhhdkgzbmZLbVN6cGhsVlFjeEp4Z0FVVTh2Mlpv",
+          "type": "news",
+          "title": "KRAFTON PUBG: BATTLEGROUNDS Ends LMG Meta Rotation Early",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsZkVmNHZ0c2ktUy1Fd0FmNTFrMjBKVU1UVktoZzNXSXRGbkhhdkgzbmZLbVN6cGhsVlFjeEp4Z0FVVTh2MlpvVE40UWhGOWRfemZmaTJxd3RXeTlVSmZnZU9yVzY3aE1DRkE?oc=5",
+          "source": "게임뷰",
           "publishedAt": "2026-11-10T08:00:00.000Z"
         }
       ]
@@ -4915,11 +4939,11 @@
     },
     "destiny-2": {
       "query": "\"Destiny 2\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -4984,13 +5008,21 @@
     },
     "rocket-league": {
       "query": "\"Rocket League\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
+        {
+          "id": "CBMia0FVX3lxTE9LX0kyUFcyUk5zcWt1c3Z1RFZWbkhYUVMzUDU2Q0tGdW5tYXQzei02Y1I4OEcwcXhFQmljMkVrR1lhTWxEbzFo",
+          "type": "event",
+          "title": "Team Fortnite 3–1 BURGER BOOM | Kyohaku Rocket League Series: Season 4 2025",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LX0kyUFcyUk5zcWt1c3Z1RFZWbkhYUVMzUDU2Q0tGdW5tYXQzei02Y1I4OEcwcXhFQmljMkVrR1lhTWxEbzFoWTJDdWYyOVJrbm9IZHpHMTJkT2Q1RXNMQnZmdGk4NTV5TUFF?oc=5",
+          "source": "Sheep Esports",
+          "publishedAt": "2026-12-02T00:43:41.000Z"
+        },
         {
           "id": "youtube-HqWYYXh3H4w",
           "type": "video",
@@ -5008,14 +5040,6 @@
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85eUxlQzlQZlkyV1NSSThxNmd3djdZQlJOWXZhUHZ5eXdPbkRVclg3RDQ0bG5QUGZ0aHlwUDRkLU53SG4tbUlVZFA1X1hpOTdOYWdKZXlNVV81aDRNSV81YXNQVmVGc1JSSTc4?oc=5",
           "source": "Sheep Esports",
           "publishedAt": "2026-11-28T23:05:39.000Z"
-        },
-        {
-          "id": "CBMisgFBVV95cUxPYnFrUzBwVjhhNXZlNndmZ3Y5V0w5N19vX0xDT0oyZUtlYlNUc2xZV2lUS1dYbWVrakd1MmE3NU5GQ3lWZGZE",
-          "type": "news",
-          "title": "Jimmah announces retirement from professional Rocket League coaching",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnFrUzBwVjhhNXZlNndmZ3Y5V0w5N19vX0xDT0oyZUtlYlNUc2xZV2lUS1dYbWVrakd1MmE3NU5GQ3lWZGZEdE1tQXF0M0pXUGxXVXhRdzB5cjMtTFdIZi0yWWZXM3pMQUdCYkhTWjBxSkVPdmVQRFlrcDlIUTJvaWUzMHI5MEo3djU1UGhQN0c5WFJLWGVCWjlxazlXRUduM09sREVpZ1lIbDFSRXIzWU1n?oc=5",
-          "source": "Sheep Esports",
-          "publishedAt": "2026-11-23T20:30:00.000Z"
         },
         {
           "id": "CBMitAFBVV95cUxNdTN0dE5GNlZNczhOR0JKYW1oVnpRVHBWd3g0WlVZQU1SN1VqVURrd0dSTlhEZHhGT2FHVUFSOUtkakYtb0du",
@@ -5051,7 +5075,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -5080,7 +5104,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -5115,7 +5139,7 @@
     },
     "warframe": {
       "query": "\"Warframe\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -5139,24 +5163,16 @@
           "publishedAt": "2026-11-28T08:16:10.586Z",
           "thumbnail": "https://i.ytimg.com/vi/hcfQbzCHVvk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLA-36T7EN0MV_KtfL560SCH6gyrqA",
           "relativeTime": "2일 전"
-        },
-        {
-          "id": "CBMimgFBVV95cUxPNjN2aU5wNTl1RHE5ZWw4cm1zaVpEcFgydmwya2ZFdER6VWM0cHNzOUEyVlMzb3MzQ2R5SkNiQ1pDNXVkMHdt",
-          "type": "event",
-          "title": "Digital Extremes, Warframe의 Tau 업데이트는 속편에 가까울 만큼 규모가 크다고 밝혀",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNjN2aU5wNTl1RHE5ZWw4cm1zaVpEcFgydmwya2ZFdER6VWM0cHNzOUEyVlMzb3MzQ2R5SkNiQ1pDNXVkMHdtVU41UjRIYXlfYzl5cHFFTFcxdm1lVnVWeVBFVGpEZHFsNGEwbVVJZDU5Yl9Oa005MVJCc01HQnBIQlBVdmNpOXBHbDJSTUpaTUpIRVpwbjA4NHhR?oc=5",
-          "source": "Mezha.net",
-          "publishedAt": "2026-11-27T13:01:00.000Z"
         }
       ]
     },
     "dead-by-daylight": {
       "query": "\"Dead by Daylight\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -5184,14 +5200,6 @@
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNLUFPMGctTTN0YjNDZDFTd2F0UGVRR3hkNzJJZVlRVVNldzgzNzkzODRBMzBuT3ZYbzZEcWJ0QkVxMERERHQ3RTdHek1SaV8xa3dNYjFKS3JQSk9yTUZDVXdIMVpHTUg1c3RiUWZ1MzBhZGFyMktJUUZDOTFRcm5pMFlQRXNoVElURTRHeHIydHZzbHlWUC0yN1VjRkFXVFRNT2JINXpTeEJfR3RqOW1zMEoxS3JuZS1sdHlkYzl2OUhWRWpQbDJ4ZGotZktYRElWem5qNGdBcnJvSElrY1BkWHNqN3ZRLXpjM3paRg?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-03T08:00:00.000Z"
-        },
-        {
-          "id": "CBMiiwJBVV95cUxQNFZ5bW5PMDNGMnV6WmpEVFgwY0plc2RocGZkVnpSOEVtcnRoOG9wTVpXVF9qbjcwdEJHaEVOcHdrYWJtOEda",
-          "type": "news",
-          "title": "TheBurntPeanut의 Dead by Daylight 방송 논란에 개발사 공식 사과",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNFZ5bW5PMDNGMnV6WmpEVFgwY0plc2RocGZkVnpSOEVtcnRoOG9wTVpXVF9qbjcwdEJHaEVOcHdrYWJtOEdaeUVZMDZNZnB2UDNRbUVpM2tQVERPZERhak9aZTlITXFlSUpXVDNXajBMeFVCcG9rM1dLOWNUOXlmdFh4czVnR3lCR3ZMbjc4amxCN3BiNzFBZHVMclBKczM2OGlnSVRwR0I5N0dQOFU2QW9RdWF2dUtpTG5DTWRlN3JXV1NDRHJRdGlBQkQ0Y094Y2drZ1dNb2dMNmQ3cXFRVnBWSUFOM0lUc3pYblZzamFNWW1iQkdRTFc5QmhPbFc1SGl0Q2RrV3pHZWc?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-02T08:00:00.000Z"
         }
       ]
     },
@@ -5236,11 +5244,11 @@
     },
     "dragons-dogma-2": {
       "query": "\"Dragon’s Dogma 2\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -5264,19 +5272,19 @@
           "relativeTime": "8일 전"
         },
         {
-          "id": "CBMi0gFBVV95cUxPcTQwa19JcjA0Wmo2QmF1aVI3ejczR21TZWJid0ctV1BJZEJmMmZTQVFVNUhMU1I3Qk05dGxoY1VlUGZQTFBt",
-          "type": "news",
-          "title": "Dragon's Dogma 2, Delicious in Dungeon 컬래버레이션 추가",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcTQwa19JcjA0Wmo2QmF1aVI3ejczR21TZWJid0ctV1BJZEJmMmZTQVFVNUhMU1I3Qk05dGxoY1VlUGZQTFBtQlV2N2xNcUZPaWF4cTljYkU0WTlhRXBXX1dQYVllVV9GVGlhd29rZzhEcFUyLUFNc1VfcVQ5UjRSdnFrTEFvSnVVc04zUGVUR2VlY21pTXpCRl9Ib1cyc1U5c3lnNkd2WDR6bGpwOHFEQmpBV0dObXp1TERobUhUNW9MMFhxcjhZUW5lbWhLcmZmckE?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-04T08:00:00.000Z"
-        },
-        {
           "id": "CBMijgFBVV95cUxOQzdneHd5aUsxVXpXQzZPMWZISW56TjhxMjBEM2IwSVNDWTNxY3hHMHR3S3ZDZTczT1VOeml4MldaOTJvYXN4",
           "type": "news",
           "title": "Dragon’s Dogma 2 기간 한정 ‘던전밥’ 크로스오버 시작",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQzdneHd5aUsxVXpXQzZPMWZISW56TjhxMjBEM2IwSVNDWTNxY3hHMHR3S3ZDZTczT1VOeml4MldaOTJvYXN4cU82cmF6Vkd5MVVOTTFPblVaNXlaaXpYRjlibFdCdGk2NWZJUGtDS2ZSUE5DSkVORFhYY3lmdEx4Uy1QYzdGYzVObDcyZzFn?oc=5",
           "source": "Mezha.net",
+          "publishedAt": "2026-11-04T08:00:00.000Z"
+        },
+        {
+          "id": "CBMi0gFBVV95cUxPcTQwa19JcjA0Wmo2QmF1aVI3ejczR21TZWJid0ctV1BJZEJmMmZTQVFVNUhMU1I3Qk05dGxoY1VlUGZQTFBt",
+          "type": "news",
+          "title": "Dragon's Dogma 2, Delicious in Dungeon 컬래버레이션 추가",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcTQwa19JcjA0Wmo2QmF1aVI3ejczR21TZWJid0ctV1BJZEJmMmZTQVFVNUhMU1I3Qk05dGxoY1VlUGZQTFBtQlV2N2xNcUZPaWF4cTljYkU0WTlhRXBXX1dQYVllVV9GVGlhd29rZzhEcFUyLUFNc1VfcVQ5UjRSdnFrTEFvSnVVc04zUGVUR2VlY21pTXpCRl9Ib1cyc1U5c3lnNkd2WDR6bGpwOHFEQmpBV0dObXp1TERobUhUNW9MMFhxcjhZUW5lbWhLcmZmckE?oc=5",
+          "source": "games.gg",
           "publishedAt": "2026-11-04T08:00:00.000Z"
         },
         {
@@ -5346,7 +5354,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -5371,7 +5379,7 @@
     },
     "resident-evil-4-remake": {
       "query": "\"Resident Evil 4\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -5501,13 +5509,21 @@
     },
     "honkai-star-rail": {
       "query": "\"Honkai: Star Rail\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMipwFBVV95cUxPWGVoSFc4RDVta2ZkX0hnYmVIVVRrYVZ3UUVqOVBrSXdfZlJjZW9nOUFCdVBTN0ZfNEVPdHJGc1FldGJ4N0Zl",
+          "type": "news",
+          "title": "UGREEN과 Honkai: Star Rail은 러시아에서 야오광을 테마로 한 액세서리 컬렉션을 선보였습니다.",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWGVoSFc4RDVta2ZkX0hnYmVIVVRrYVZ3UUVqOVBrSXdfZlJjZW9nOUFCdVBTN0ZfNEVPdHJGc1FldGJ4N0ZlZjQwLXBRZVpEeGVYbXhHa1MxcFhYeUNDNVBCQmo4SlJvaDdrNUtRQ2pVQUJjRGk0WW0xSi1KNUhyOF9GVU1KMERITzZVTXFrS1dhN3pFd3d1bWVVbTc2R1h5NVRWVmxsWQ?oc=5",
+          "source": "Wotpack.ru",
+          "publishedAt": "2026-12-01T13:01:16.000Z"
+        },
         {
           "id": "youtube-PtntN5oBGEo",
           "type": "video",
@@ -5559,13 +5575,21 @@
     },
     "roblox": {
       "query": "\"Roblox\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
+        {
+          "id": "CBMi2AJBVV95cUxPT1g3dElnWkpMTkd4OVdCNE9wWGFpZjBEQUVucExnX1ZGXzVqVTdOZWhyMExhbGxVTG9FUXJaYWYxNFdpOE5s",
+          "type": "news",
+          "title": "Roblox Select 총정리: 대상 연령, 플레이 가능 게임, 채팅 기능 안내 가이드",
+          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPT1g3dElnWkpMTkd4OVdCNE9wWGFpZjBEQUVucExnX1ZGXzVqVTdOZWhyMExhbGxVTG9FUXJaYWYxNFdpOE5sQzBsRTVRVzIyZ3RXNDM4VlN1c1pkZXdBcE5fbXVMSGloRzJVWjZrVHpiUi1xU3hVdWhiWkN0eWVodzVyTkw3R0Rrdk1UUDQtOGpLUmN6R1RZNEZ2REJKN3oxWENGUUJYWVRiYmV5QnNqSzBtX3pKanVLOFBweWZKTzVYTklxWXZFZWxfbzhNM2xDQ1RFRmlaX2wybjVtakJTVUhPMG9jUmFiYllDcFhfTU9KVDJwWkhmaFpJVDFfa0ZodkEwMU1acWRsZG5Ca193dUxnQ0ZsUHZ2NzRCS2tDaDBMV3pyRTBmTHI4aWdzQWY5LWNUblpOY2tISHFGMk1hMmtEcmpTNnd5ZGVBQ3M0QWhpZVNidk1mcw?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-12-01T23:01:25.000Z"
+        },
         {
           "id": "youtube-rRiKf9xgEVc",
           "type": "video",
@@ -5627,14 +5651,6 @@
           "publishedAt": "2026-11-10T02:01:38.226Z",
           "thumbnail": "https://i.ytimg.com/vi/046-PjnIP4k/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLD0J8knLCy_mNeF1rnxVYZ6E_KQ8w",
           "relativeTime": "3주 전"
-        },
-        {
-          "id": "CBMitgFBVV95cUxQQkdWdm1FNnhQcTdhTGp1Q1dkYVJpd3hpS3NJeEtYeXAzWFYtNndzTW54bUhCREFYa2tGcjcxemktQ1RTTzNM",
-          "type": "news",
-          "title": "The Sandbox: NFT 소유권, 사용자 제작 게임과 크리에이터 경제로 Roblox에 도전하다",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQkdWdm1FNnhQcTdhTGp1Q1dkYVJpd3hpS3NJeEtYeXAzWFYtNndzTW54bUhCREFYa2tGcjcxemktQ1RTTzNMZEtGNE1FVlNjZWFWdU9IektkWFpSMUlMUVE5WUF3eEp5TGVUXzdHRC1sbTgzMDh1TnNibGpwM1FBQUx6WnhtVEVrR2hrZVdReVNNX3pOTldTTzUwUElaWTVKQWdOb2RjQVcxYUlER0FacUl2V28xUQ?oc=5",
-          "source": "quasa.io",
-          "publishedAt": "2026-11-03T08:00:00.000Z"
         },
         {
           "id": "youtube-OfObWnrucRY",
@@ -5699,7 +5715,7 @@
     },
     "genshin-impact": {
       "query": "\"Genshin Impact\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -5715,26 +5731,10 @@
           "publishedAt": "2026-11-25T08:00:00.000Z"
         },
         {
-          "id": "CBMif0FVX3lxTFBlZEExdkNWVDkzNVR4U3ZCalozTWZZRjFjRTdKcWozd3NJUHVmYjFZdkZXMXVmMjl3ZGhPRWpBOWxIVWc2eHdl",
-          "type": "news",
-          "title": "원신(Genshin Impact)의 날개봉(Winged Peak): 모든 상자, 퍼즐, 그리고 100% 완료 방법",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlZEExdkNWVDkzNVR4U3ZCalozTWZZRjFjRTdKcWozd3NJUHVmYjFZdkZXMXVmMjl3ZGhPRWpBOWxIVWc2eHdlQ2x6WHBPN3RPNDFDYzNNVjdOSkdEYVJjbm9aS1huMnY3WGxaSTUwWjNPOFZzVGQ5b0FBVkZzZTg?oc=5",
-          "source": "Wotpack.ru",
-          "publishedAt": "2026-11-21T08:00:00.000Z"
-        },
-        {
           "id": "CBMioAFBVV95cUxNNDBmU1ZlZkNVaThPZlYydzdKQ3p6WG42akpsNGVlcnZEekZ2QmhidjBFeTZLWW9YZ0tuZmI0eEJSbTVkcF80",
           "type": "news",
           "title": "원신(Genshin Impact)의 노보키테즈그라드와 날개봉에 있는 모든 퍼즐 해결 방법",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNDBmU1ZlZkNVaThPZlYydzdKQ3p6WG42akpsNGVlcnZEekZ2QmhidjBFeTZLWW9YZ0tuZmI0eEJSbTVkcF80SGdfT01lT2JsQ1ZpSHRYQW5IU21EaThlejFBekpxa0lyeVRzWG1rS1dzeVlkVTMzckJnSnZfMHNwUjBYQThLZUJsYlpMa1lXaU9yeG5oOHZ3UkpNczBRNXVx?oc=5",
-          "source": "Wotpack.ru",
-          "publishedAt": "2026-11-19T08:00:00.000Z"
-        },
-        {
-          "id": "CBMihgFBVV95cUxNdXZkaVdUcXBOS1JUYkM0MGdlR1dLdkRtR3JMb0ZGMVNLRUlaZnRsanZIeUtQaEpiOVdtbXJSTnRfYmlza0R5",
-          "type": "news",
-          "title": "원신(Genshin Impact)의 고대 엘프 도시 퀘스트: 완료 방법 및 녹화본 활용법",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdXZkaVdUcXBOS1JUYkM0MGdlR1dLdkRtR3JMb0ZGMVNLRUlaZnRsanZIeUtQaEpiOVdtbXJSTnRfYmlza0R5SlVpdzJ1QVd4dWVYTHE2UDZTZU91dXRJRWNYSkIxdFJCSUxyZjFhZGNlTU1tSXRMM0drdDdUbGdPajNHSERfdw?oc=5",
           "source": "Wotpack.ru",
           "publishedAt": "2026-11-19T08:00:00.000Z"
         },
@@ -5763,10 +5763,26 @@
           "publishedAt": "2026-11-11T08:00:00.000Z"
         },
         {
-          "id": "CBMijAJBVV95cUxNdl9MVVIwUTEtbXBUTC1LbTV5dGcza21TSExLOVg2WW1aZ2t1ODR0M0VnZUNrSmdXcHNLenpTVURWd2F2QWNO",
+          "id": "CBMixwFBVV95cUxPeENjVWFwOVM2N09HdlBuTUp4anphMXhKXzl1dURNWVhBRGRwZGk2NnRrd01XTFVkYl9Fd3AwWGt5eHpwa25k",
           "type": "news",
-          "title": "Genshin Impact 7.2 공략: Old Kitezhgrad 선령 3마리 퍼즐 해결법",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdl9MVVIwUTEtbXBUTC1LbTV5dGcza21TSExLOVg2WW1aZ2t1ODR0M0VnZUNrSmdXcHNLenpTVURWd2F2QWNOOWNOOFdhNHdJdjAzZ1EzWjdoTnZ4SXFvcVh1eFNQSUktdlYwaHZoU1dpOUMyRm5vdUVnZU5xTHo0VjU4WkFFSVJHTk1POWpteDN5TEtxdnduUHg3bkJDUVQ4SmVERHYyb3lCU1JNOEpmZlZOaHdUUWx0OWtKdHp0NlBCc3ctakhSM3RhdjB3cEd5SXktdnRXckRwZS1MbkVnTmIxNW5mWDUyTkpTYmtzYVl1Z1lZNVo4OC1kTUFlWXBnYm1mRmxLdktyb3cx?oc=5",
+          "title": "Genshin Impact 7.2 공략: Teplo Oasis Monitoring Device 퍼즐",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeENjVWFwOVM2N09HdlBuTUp4anphMXhKXzl1dURNWVhBRGRwZGk2NnRrd01XTFVkYl9Fd3AwWGt5eHpwa25keWJ5b280ejJmSzdpazkySjdnMEx3b3hWUlFYVE9FcmRFQ2ZCRmNSUVJmbHJ1OF9vZFNPWkNrNVNrN0I3SzFLdXFCeFpCQUJ0OUxqSl9RR0ROY2N2RW1QVFFPZEtYZi1BRG1PemZwU0tlSDhsYjJldlZLeVJWbm5VdXp3T3BpZDU0?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-09T08:00:00.000Z"
+        },
+        {
+          "id": "CBMizgFBVV95cUxNeWpDeWYzeW5zdzBOVFB0UUJQaUQ1eFpRQlktRnlZNlB4UkFlOW5USUtjZ3pnVUZoYzBaSXVnaV9qZ0dGSGNZ",
+          "type": "news",
+          "title": "Genshin Impact Ancient Scale Cave 선령 시련 공략",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeWpDeWYzeW5zdzBOVFB0UUJQaUQ1eFpRQlktRnlZNlB4UkFlOW5USUtjZ3pnVUZoYzBaSXVnaV9qZ0dGSGNZZVhuNEZJRE1qNk1vM2FDR3hPdmhNRjJIX1lQaDFUSjRQMWxGWmk5M1NPT0ladGpjODktWi1jVEFyZktIeGN6Wmt2eGFYX0J6Szk3S1VfaUVUUHYzUkloXzNOQnVhTC1qRjIwb2t5b2pSclRwR1NhM0ZwRi1MdWpQQXA3X3ZZZVVpUzNvYzRtQQ?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-09T08:00:00.000Z"
+        },
+        {
+          "id": "CBMi5AFBVV95cUxQb3A0cHdSa2htYlBVWEpTXzN4cmFkcm1kX1YzYTFXNzhPYTlobHVGX1RJTnJ0YXJQZ0xhcE1zQUR4ZHRUTTA3",
+          "type": "news",
+          "title": "Genshin Impact Two Heroes of the Old City 숨겨진 업적 공략",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb3A0cHdSa2htYlBVWEpTXzN4cmFkcm1kX1YzYTFXNzhPYTlobHVGX1RJTnJ0YXJQZ0xhcE1zQUR4ZHRUTTA3VEZGRThXYW5mdWRJN1U4VTFnYnplTGo3TDhhSXByUmYtbm4xbk05bEw1cnRQY2tpWlJuM29TUGVWRnZQTF9udVlKMGZlVS1Da3I2VjFMTTVaMjFsZi02MThVS3czMWZLaHpVa0hLM2gtYXZ1ajl0U0s0VHJHUWVMc2sxSXo3SVRMTndtdUV6NDdISkdrYjZyeXd2bk1GcFRIZnNSN0Y?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-09T08:00:00.000Z"
         },
@@ -5788,7 +5804,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -5879,7 +5895,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -5896,7 +5912,7 @@
     },
     "pokemon-go": {
       "query": "\"Pokémon GO\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -5953,7 +5969,7 @@
           "title": "Pokémon GO에 새롭게 추가되는 유료 선물 기능으로 행복을 나눠요!",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QUUtpWC11MTk5OFM0VmZhS0UyVURrQ1pxa0dyVElzenFFb0RsUUdPbGg3b09NMnN2ZnFMOUR0X2Iza1hseU1uY0lnZVpRZjZucWw4VVlTMS0?oc=5",
           "source": "Pokémon GO",
-          "publishedAt": "2026-11-24T00:56:12.000Z"
+          "publishedAt": "2026-11-23T08:00:00.000Z"
         },
         {
           "id": "CBMikAFBVV95cUxNNE9fMEZ2WVk4M0sxVXpaU3Y3eDBKdUNCXzF1bENKd1hUc1pDaVJteXRPM3Z2LU9Mb0p6YjlnaU03MU1xcHRK",
@@ -5964,18 +5980,18 @@
           "publishedAt": "2026-11-17T08:00:00.000Z"
         },
         {
-          "id": "CBMiXEFVX3lxTE8tMWRtb0lBYlVVRWNvVjFUaXFQRl9fQ29qVVRCZVBlQjI1TVh2dkh0WHJfOXhGZFRQSlB0NmZ4emZ5Sm9BQWVs",
-          "type": "news",
-          "title": "크록스의 새로운 포켓몬 컬렉션이 \"Pokémon GO\"를 찾아옵니다!",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tMWRtb0lBYlVVRWNvVjFUaXFQRl9fQ29qVVRCZVBlQjI1TVh2dkh0WHJfOXhGZFRQSlB0NmZ4emZ5Sm9BQWVsbEp5d2gwZ3NwZHJCcHJfTjZjOE5z?oc=5",
-          "source": "Pokémon GO",
-          "publishedAt": "2026-11-16T08:00:00.000Z"
-        },
-        {
           "id": "CBMiVkFVX3lxTE9GbGs5TnNKZnBOZmcxdFUzYlF2QzBwTHFOVmQzbTJmdmFiRl9ZRWpkODhSb2J0VmNxZ0dDdU1KSVR5VXRzREFN",
           "type": "news",
           "title": "\"Pokémon GO\", 듀오링고와 함께 새로운 언어를 배워요!",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GbGs5TnNKZnBOZmcxdFUzYlF2QzBwTHFOVmQzbTJmdmFiRl9ZRWpkODhSb2J0VmNxZ0dDdU1KSVR5VXRzREFNclRDMHlqRWpIWXJQME1n?oc=5",
+          "source": "Pokémon GO",
+          "publishedAt": "2026-11-16T08:00:00.000Z"
+        },
+        {
+          "id": "CBMiXEFVX3lxTE8tMWRtb0lBYlVVRWNvVjFUaXFQRl9fQ29qVVRCZVBlQjI1TVh2dkh0WHJfOXhGZFRQSlB0NmZ4emZ5Sm9BQWVs",
+          "type": "news",
+          "title": "크록스의 새로운 포켓몬 컬렉션이 \"Pokémon GO\"를 찾아옵니다!",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tMWRtb0lBYlVVRWNvVjFUaXFQRl9fQ29qVVRCZVBlQjI1TVh2dkh0WHJfOXhGZFRQSlB0NmZ4emZ5Sm9BQWVsbEp5d2gwZ3NwZHJCcHJfTjZjOE5z?oc=5",
           "source": "Pokémon GO",
           "publishedAt": "2026-11-16T08:00:00.000Z"
         },
@@ -6087,7 +6103,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -6181,7 +6197,7 @@
     },
     "candy-crush-saga": {
       "query": "\"Candy Crush Saga\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -6296,7 +6312,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -6335,7 +6351,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -6543,10 +6559,10 @@
     },
     "steam-1478500": {
       "query": "\"Big Walk\" when:30d",
-      "fetchedAt": "2026-11-30T08:10:07.809Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
-        "news": false,
+        "news": true,
         "youtube": false
       },
       "items": [
@@ -6704,10 +6720,10 @@
     "steam-2139460": {
       "query": "\"Once Human\" when:30d",
       "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "status": "partial-cache",
       "sources": {
-        "news": true,
-        "youtube": true
+        "news": false,
+        "youtube": false
       },
       "items": [
         {
@@ -6756,7 +6772,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -6817,7 +6833,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -6873,11 +6889,11 @@
     },
     "steam-2950790": {
       "query": "\"IRON NEST: Heavy Turret Simulator\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -6942,7 +6958,7 @@
     },
     "steam-2138330": {
       "query": "\"Cyberpunk 2077: Phantom Liberty\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -7004,7 +7020,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -7081,11 +7097,11 @@
     },
     "steam-4108000": {
       "query": "\"Machine Party\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -7154,7 +7170,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -7195,7 +7211,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -7222,7 +7238,7 @@
     },
     "steam-3932890": {
       "query": "\"Escape from Tarkov\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -7244,7 +7260,7 @@
           "type": "news",
           "title": "Escape from Tarkov 무기 티어표 2026: 최강 총기 순위와 가성비 세팅 완벽 가이드",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVjVQUl9BZUktMThmRWoyN3hpa0J1OTZncGRVbVZXWDVxbkhCejRRMk5EQW85R2dyNkUxTTQzNklfNlAyZUhaMmxDM1VDRDdlYUpqd0NBRjY0bzl4MWJJVlFhUEM1cWhVOTFNaFd2VG5feDhpOVp0eDFUbktKQVdMSjBpNFlfaXZOZVlOeGJNTTF6SU5CeGpHbmdhUk4zN0RENjZMa3Zkdk1EVXl2SlVpSVhfb1A2Vmg0WjhJdVllZDYyeWNzbTcwT190a0lYWXZyVFBwZmF3?oc=5",
-          "source": "MMOEXP",
+          "source": "MMOexp",
           "publishedAt": "2026-11-09T08:00:00.000Z"
         },
         {
@@ -7267,13 +7283,21 @@
     },
     "steam-3564740": {
       "query": "\"Where Winds Meet\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
+        {
+          "id": "CBMi5gFBVV95cUxPS3RpVTdscVc1WElyZUZHWVpuR1A4TTdCa2NBYnBVOTRhTlhITFNGWDBsbDNHYnJ0THR5UFhPY3ZBWXhwbGh5",
+          "type": "event",
+          "title": "Where Winds Meet 신규 강남 확장팩 출시일, 12월 25일로 확정 발표",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPS3RpVTdscVc1WElyZUZHWVpuR1A4TTdCa2NBYnBVOTRhTlhITFNGWDBsbDNHYnJ0THR5UFhPY3ZBWXhwbGh5TmdJME5HckZKY0Y3Yjh2NExVUmRlbW5pS1RlcEo4VGFqUURIMzZRaUdWdGlqQldONUh3OHdQZTlKYndoX01lZkFDV21vQ2V2dkRCeVVEYjhCOVpzaldzcmZWZWFNa3lqYzI1WnY4M0pwZkc2bGNKUlQ0SS1hbTFCZ1ByaWRNREZ4ZDBjMTV6X2JwV3pKSzB6U3JqVWlheXJNQ0JtMHFCZw?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-12-01T16:15:10.000Z"
+        },
         {
           "id": "CBMipAFBVV95cUxOaFZJdE5PN2hYM1kyTkJ2WW9oSkFQWUVmMk80aVgwSU1pTUpVUDI0Mm12OU80RDZERC0wdUR2M2RzVGNlYURy",
           "type": "news",
@@ -7311,36 +7335,12 @@
           "publishedAt": "2026-11-27T13:42:25.000Z"
         },
         {
-          "id": "CBMipAFBVV95cUxPdGVZRUVUb2FhR2FuZC0xR2R2NWR2dElxQXdWTGc4SFV3YUo0RE8zbmZDTXFMVmJDcElPYk1aTUZ0SUtQeGJj",
-          "type": "news",
-          "title": "NVIDIA는 액션 RPG 게임에서 DLSS 5를 선보였습니다. Where Winds Meet RTX 5090에서 4K 해상도로 실행",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdGVZRUVUb2FhR2FuZC0xR2R2NWR2dElxQXdWTGc4SFV3YUo0RE8zbmZDTXFMVmJDcElPYk1aTUZ0SUtQeGJjUHB3TGptWERvZFc0UTB4aG9IT2pIOTRMTTRkYTBWVjRPdFVNMklkMjlCZVBac0RfdEhGbzh0a2NaZlluOXNjamZnR0hWLVZVRHpFTWNRbVB0YTZKVDlHN3lWWGI5Qw?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-11-25T11:03:00.000Z"
-        },
-        {
-          "id": "CBMiigFBVV95cUxNREM4TXFyRmRkVldOeXNhUkxwZ21rOVdJNHBvTGlwWHVrRmEwcHBiNExUMXN6RWhBNEQ0dm5EdWt4N0l2bDFP",
-          "type": "news",
-          "title": "Everstone Studio가 NVIDIA DLSS 5를 통해 'Where Winds Meet'를 향상시키는 방법",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNREM4TXFyRmRkVldOeXNhUkxwZ21rOVdJNHBvTGlwWHVrRmEwcHBiNExUMXN6RWhBNEQ0dm5EdWt4N0l2bDFPUFFKOXp6X2FHY0VrV1QxcDI5VkNneTZUN2p1SWh3a09CeHFYVGs5ZDNQUC12YndmMmloMUNlMHREZGhqMVM1Y3JoVUE?oc=5",
-          "source": "blockchain.news",
-          "publishedAt": "2026-11-24T16:15:02.000Z"
-        },
-        {
-          "id": "CBMivgFBVV95cUxOeTZZalByNDlZY3RLR01DQThhWWRhYzBqUzJkMTg1bW5nYXFka3EtdWZVRmpDbFJqU3NqcUxKdlFVbU5HR29I",
-          "type": "event",
-          "title": "DLSS 5를 지원하는 GeForce Game Ready 621.40 WHQL 드라이버가 출시되었습니다. Where Winds Meet",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeTZZalByNDlZY3RLR01DQThhWWRhYzBqUzJkMTg1bW5nYXFka3EtdWZVRmpDbFJqU3NqcUxKdlFVbU5HR29IZnRXREdMVjhUUFNrMk9DdUJHVGRHcXluSUdGbDhYQW1tMEVSNWxCTEhUNkdUZTFacUhJc0Q2aElDNVlmNmtBTzlDbFByWGZvSFZXODQydjN1ZVVtblBua3FfZjNDSkRWdlhEalpBdmVOOU1YcmF4Umxmemt3eUtR?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-11-24T14:36:40.000Z"
-        },
-        {
-          "id": "CBMirgFBVV95cUxPNHJyTkphXy1PSGVhY2Qxa05qU3A3dm9NU1A2X2lQdmFTbFdqeEEtV1NKb2VjQk1LOXY2eXhCYlZJakJHb0JT",
-          "type": "news",
-          "title": "GeForce RTX 5090은 최대 430 FPS를 기록했습니다. Where Winds Meet DLSS 5 활성화",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHJyTkphXy1PSGVhY2Qxa05qU3A3dm9NU1A2X2lQdmFTbFdqeEEtV1NKb2VjQk1LOXY2eXhCYlZJakJHb0JTNk5HX3JhSEdJXzljemJWZGhGUURkS25KdEtOM3hKUlRXbGZyaTE0elZZcFp3UHJZSXk3SHcxOFIyOWRubXFLMlJmcnAxR1NQbVFMbUFTTjFCSGgwT1BpYThNSFBvS2FaTk9FUHREYnc?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-11-24T14:23:50.000Z"
+          "id": "CBMiXEFVX3lxTE9YdlY1WFpDTmZxNEVBUzkyaWN2bHVVTzBkbUR2VzZ3YjZQbWRHaWZOeFJJdlExLU1Pd1VfYUpKaUFtdy1qcTNO",
+          "type": "video",
+          "title": "[OST] Plucking Vetch (采薇) | Flute Cover | Where Winds Meet 燕雲 연운십육성",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YdlY1WFpDTmZxNEVBUzkyaWN2bHVVTzBkbUR2VzZ3YjZQbWRHaWZOeFJJdlExLU1Pd1VfYUpKaUFtdy1qcTNOWXU3WEh1Rlp6Mld5YVZmSGZ0ZWla?oc=5",
+          "source": "YouTube",
+          "publishedAt": "2026-11-27T13:42:25.000Z"
         },
         {
           "id": "youtube-Ua5EH6Sn79k",
@@ -7421,7 +7421,7 @@
     },
     "steam-3017860": {
       "query": "\"DOOM: The Dark Ages\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -7452,15 +7452,7 @@
           "title": "DOOM: The Dark Ages, 초기에는 Xbox 콘솔 독점 출시 계획 고려했었다",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcEVmRWJYOUI1elZjb3NaN2VTX0tSWl9abU1EVW4yek5zbm1aMER5ME1SZ3VmM05ReUdBUG5iWk5DUFpaNzJmNEhsUnVKWWZpZFBJbUpjWFRVN1pqU1lkcDU0NDZJdkFSSVZFbGVtaXdfMGlYUHpKR3ZPWVJ5eHdaQ29CUkhSY0xNMkRnQjU5Q2NuSWRpM3NLS0tvOGxtYTlNckRqTml2NDk1OUFvODdaNUY5MzItcmdzcDI4d0lXbklIcnNuS3JDSHV1V3FpUUxRb2cyZ08zbDdSdmM?oc=5",
           "source": "games.gg",
-          "publishedAt": "2026-11-23T16:07:26.000Z"
-        },
-        {
-          "id": "CBMi5wFBVV95cUxObHc1cTdVeHdsMlhIMzZKb0EycExvUFZ5UVJORXlSUFRtRWVGS2xoOFk1cm5tbjB3WDlKTzRlai0wMHFzQzhV",
-          "type": "news",
-          "title": "Slaughter Mode 가이드: DOOM The Dark Ages Skulls 및 Risk It 공략",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObHc1cTdVeHdsMlhIMzZKb0EycExvUFZ5UVJORXlSUFRtRWVGS2xoOFk1cm5tbjB3WDlKTzRlai0wMHFzQzhVd1NONkFpZWVRcGY4MUk1ejRJUFRVak50UEY1UjFVb3BMaE5vV3EtZS1jaXJRUUcxVWxURkJkakw5SXM0dFpEWHVZSnJ1YVdRYmh2YjI0LV9CcnI4aW1weW1aZEpJSF9TWXF4WmhudWw2N0N3M1NzakhZY0lTSVBlY05nbWt0a0loZUJYakQzai1Ncjh3UkZhcV80UDBaZXU3NTNhdjNHZlk?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-18T08:00:00.000Z"
+          "publishedAt": "2026-11-23T08:00:00.000Z"
         },
         {
           "id": "CBMirgFBVV95cUxPajRXSy1hNUotQzFiRUNrZlFsY3RmM1BRbTQ4Wk51el9MTHA0NDdJakpNMk5LMENiUkxmWmNSZ3ZFbzBfdVJP",
@@ -7490,7 +7482,7 @@
     },
     "steam-1973530": {
       "query": "\"Limbus Company\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -7550,7 +7542,7 @@
     },
     "steam-2483190": {
       "query": "\"Forza Horizon 6\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -7648,18 +7640,18 @@
           "publishedAt": "2026-11-06T08:00:00.000Z"
         },
         {
-          "id": "CBMi1AFBVV95cUxPLV9vRkFtM1RxTGNuMmt4c3RaakwtZHkyWUVlY09nYV9Idl9lSjVGMENLSmltbllfTzVDVmRiQ3pycGZEcHZG",
-          "type": "news",
-          "title": "Forza Horizon 6에서 2025 Porsche Macan GTS 획득하는 법",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLV9vRkFtM1RxTGNuMmt4c3RaakwtZHkyWUVlY09nYV9Idl9lSjVGMENLSmltbllfTzVDVmRiQ3pycGZEcHZGQzEwazRzclhVc1BJcy1SVVNvS05QQmNsVmw3ZGxyUUVCQi1iUnJaRFktU2J5aXlRdnFNUV9EN3p6RnFmcHRpRWc2VVF4MlJuRXllZFVteXh0U2VjaUY0LTBuZXdHaGNFUEFVWVF4cHZadkFxNFZUVFVvYUtjLVppa0trd05ObVFYVTl6S09XclZQQUFsag?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-06T08:00:00.000Z"
-        },
-        {
           "id": "CBMixgFBVV95cUxObkM3RUYyNWp6aml2UFFRNTFSeXpiUVdzSnZYNldkMGJCUkRjaFZrcks0NFNOTEZTQ0VhbHl0blMwSk94LTdP",
           "type": "news",
           "title": "Forza Horizon 6: 2025 Volkswagen Electric Buzz 획득 방법",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObkM3RUYyNWp6aml2UFFRNTFSeXpiUVdzSnZYNldkMGJCUkRjaFZrcks0NFNOTEZTQ0VhbHl0blMwSk94LTdPRVYzTE9mUjFZbHdybzU0OEVzOVRwMU1nazN2NmZ3U0ltbURjZGMyTmRlNk9NSkRFamFYaFU2WXdiYThnQUttZGpBcVJYRDlCYnVicnB2QnRUMHdZQmxVOEJXODBfUElnSk42enUtSzlSczY3cEMtYTZwcWIyWllKQzV6ejdDaGc?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-06T08:00:00.000Z"
+        },
+        {
+          "id": "CBMi1AFBVV95cUxPLV9vRkFtM1RxTGNuMmt4c3RaakwtZHkyWUVlY09nYV9Idl9lSjVGMENLSmltbllfTzVDVmRiQ3pycGZEcHZG",
+          "type": "news",
+          "title": "Forza Horizon 6에서 2025 Porsche Macan GTS 획득하는 법",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLV9vRkFtM1RxTGNuMmt4c3RaakwtZHkyWUVlY09nYV9Idl9lSjVGMENLSmltbllfTzVDVmRiQ3pycGZEcHZGQzEwazRzclhVc1BJcy1SVVNvS05QQmNsVmw3ZGxyUUVCQi1iUnJaRFktU2J5aXlRdnFNUV9EN3p6RnFmcHRpRWc2VVF4MlJuRXllZFVteXh0U2VjaUY0LTBuZXdHaGNFUEFVWVF4cHZadkFxNFZUVFVvYUtjLVppa0trd05ObVFYVTl6S09XclZQQUFsag?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-06T08:00:00.000Z"
         }
@@ -7761,7 +7753,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -7789,10 +7781,10 @@
     "steam-4113940": {
       "query": "\"Sovereign Tower\" when:30d",
       "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "status": "partial-cache",
       "sources": {
-        "news": true,
-        "youtube": true
+        "news": false,
+        "youtube": false
       },
       "items": [
         {
@@ -8024,13 +8016,21 @@
     },
     "steam-3321460": {
       "query": "\"Crimson Desert\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
+        {
+          "id": "CBMiXEFVX3lxTFBoMm5DZlJSR2I2YXBSRFdSN2xqdmhtOVpkUi1MQ0VKWXUwRXJDOWFuWmNBcUhWQzQtTlRNWEE4cm1VcHhnUWdt",
+          "type": "news",
+          "title": "Crimson Desert? GTA 6? Player voting begins for The Game Awards",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMm5DZlJSR2I2YXBSRFdSN2xqdmhtOVpkUi1MQ0VKWXUwRXJDOWFuWmNBcUhWQzQtTlRNWEE4cm1VcHhnUWdtdWdCVW9VeDNkczNXMEZtVm5wMUlW?oc=5",
+          "source": "게임메카",
+          "publishedAt": "2026-12-01T03:16:14.000Z"
+        },
         {
           "id": "CBMi3AFBVV95cUxNeHBXNkJQOGg0TmtPbG5mN096NlBvYzlFTXhyUFJMMWp4SDJnSGJ4QVVSVkNveGpOX0d4OFREVUcwN3kwU0gt",
           "type": "news",
@@ -8048,14 +8048,6 @@
           "publishedAt": "2026-11-30T02:04:43.308Z",
           "thumbnail": "https://i.ytimg.com/vi/e94NGRUn6PI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDE_4Kksjf10Z1ieDSncLiIMUzysQ",
           "relativeTime": "1일 전"
-        },
-        {
-          "id": "CBMiuAFBVV95cUxQcEkwS2dJME5sdk5GeU5jZVZVczFCQzdTeTdQRmhPQjU1a0hSRTV5U2dTTzczalU0ckt4Wnk2VnYwYVJFOUhy",
-          "type": "event",
-          "title": "DLSS 5 출시 Crimson Desert 에 Radeon RX 9070 XT 프레임 속도를 150 FPS에서 90 FPS로 줄였습니다.",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcEkwS2dJME5sdk5GeU5jZVZVczFCQzdTeTdQRmhPQjU1a0hSRTV5U2dTTzczalU0ckt4Wnk2VnYwYVJFOUhyYTR4RkdYaGhnc09ST3Q3Vk5GelZYcUI3YkJwOVpicjQ1MTE1SjJnSnFvNlJ2U1hWWU9fYXdxUGt2MEJBd2ctOXp6ZHNya3BvZmEtN3NTUWhMdXp4bm91dmVDSHFMZmhrSjlCZnBsUU5mMk9IamViRjVF?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-11-25T14:47:41.000Z"
         },
         {
           "id": "youtube-svEXzN8ov2k",
@@ -8096,14 +8088,6 @@
           "relativeTime": "11일 전"
         },
         {
-          "id": "CBMivAFBVV95cUxONkpleTRfVUc2Smp5cHRyWGlzNmo4WlRNODQyQnphc3lDVkZmT2RwaTBiLWl5YlYyMHc3eDhkb1R3UzdnZmc4",
-          "type": "news",
-          "title": "Crimson Desert Wins Grand Prize Among Eight Awards at Korea Game Awards; AION 2 Takes Excellence Prize",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONkpleTRfVUc2Smp5cHRyWGlzNmo4WlRNODQyQnphc3lDVkZmT2RwaTBiLWl5YlYyMHc3eDhkb1R3UzdnZmc4XzFBQ1hiUkY3M01XLTNoZ1ZzclVvRVlCZXR3ZVRCTXBHd2tuU1h0VXhhX3p6QTNWQ0NuSTZ0MlVlSXo0dHVSMTBQUWEzR3V3VjROMVI3cXVaV1VGWmRSdlF6UmZCX3RSM3BveEE1VTFwdDh1cFc2bTlaUzdwZA?oc=5",
-          "source": "diarypoint.com",
-          "publishedAt": "2026-11-18T09:46:00.000Z"
-        },
-        {
           "id": "CBMiYkFVX3lxTFAxY1d1ZXhiQklwOVZIVC1ROG9RdnlKQURNWTVhdnliNVFjbTVIdVgxbEUyOEY0MWtRbFh6ZnUxSEcxNEhNS2x1",
           "type": "news",
           "title": "‘Crimson Desert’ wins eight awards at the Game Awards… sets a new record for the most wins in history",
@@ -8134,6 +8118,14 @@
           "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOX1Nrc3pZb3NxSl9nbmhhRGwtcnppQ2hnSzRzb2lydzZQYzd5U255czJublhndHZUZk9Ya3NlMEJyMWVoLW9JX2c5SmNJLU1sZlpKR2NHTGxwbGgyZ1F5Vjd2T2pHdnp0aFM4YkJiS2EtdURKZV81UDhFbjAwdklJOUgyLXJlcWgtcHZVTHJNaGV0RGt0ellmYlZJaXdud0ZTQkE3eVFOMUlpVFBFT2pJd05LUXRHUWk1Wnp3cW5TVE0wdzY2cFZLS3QzemRBZkV5WFJNYVE4RGQtYlNwN3dLLWNOU21pR01teTdBSUVWOFdiRXVnbVJON2xfV0dNTFRRQW9HY3dFVXVBMU9KUU9zSl9nVkw1VGM0RXZWTmpyZnNsbWd3?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-17T08:00:00.000Z"
+        },
+        {
+          "id": "CBMibEFVX3lxTFBXVEpWQTlaWHIzeDBES3ZRaUhZdVZUTVlBVG00UmhWX2R2RTl3M09GU0hfX0kwU1p2Ykczb0psODhrUGVsR3Ew",
+          "type": "news",
+          "title": "Pearl Abyss' ‘Crimson Desert Enhanced’ Wins PC Game of the Year at Golden Joystick Awards 2026",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXVEpWQTlaWHIzeDBES3ZRaUhZdVZUTVlBVG00UmhWX2R2RTl3M09GU0hfX0kwU1p2Ykczb0psODhrUGVsR3EwOFlnSlB2dTY5Mmx1QjUzZVhfTmpEby1nbVh0aUxTRUJLaEF5Zg?oc=5",
+          "source": "경향게임스",
+          "publishedAt": "2026-11-14T08:00:00.000Z"
         }
       ]
     },
@@ -8143,7 +8135,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -8202,7 +8194,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -8367,7 +8359,7 @@
     },
     "steam-2868840": {
       "query": "\"Slay the Spire 2\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -8438,21 +8430,21 @@
           "title": "Slay the Spire 2 rolls out major update with Neow relics",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TMGE2ampZejJfcmhtcFB4M2VfTk9SQkNydnFHZm51dnF4MGFpLVNaRWdGQWw5cDhEM0tTWWlTb0ZmekQyUFRZbnp0QW1RN3J6eXpYNkdPS19PdmlS?oc=5",
           "source": "게임메카",
-          "publishedAt": "2026-11-17T08:27:49.000Z"
-        },
-        {
-          "id": "CBMijgJBVV95cUxQWW1GSnZrV0pPeG1JTmdUVHZkUW1PSXIzSVZQdkZGYWVjWmhmWFRlVmRIQl9IUmoxeE5kdkQ5eUpaTnc3bTlq",
-          "type": "news",
-          "title": "Slay the Spire 2 Blitz 가이드: 해금 조건 및 모드 규칙",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWW1GSnZrV0pPeG1JTmdUVHZkUW1PSXIzSVZQdkZGYWVjWmhmWFRlVmRIQl9IUmoxeE5kdkQ5eUpaTnc3bTlqZ0pLNS1Fb3JoNE1CUDlweDVXVGhFWnZBU0ltOHdLM2VVRW9KT3hoU0lkbXVnS3otQy1pT0h2R2lkX1U4Mml1TVNkRHYxRHdHRHpCd3pueFU1MGRlVXpXYVVWV0FLRXlzQ1JZNUlUM0VnX1pUMW5iVzNNdk1ZczQzdjhIblFFbGFMN3o3RGlDdFhvMk1HQmRZcVFrTEFHaktyYUpYd0RzdHVmeDlGU1hySHhxOFp0VU0tU3ZnNjFTdkE2eFFiVnI0UUNwZExLVlE?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-16T08:00:00.000Z"
+          "publishedAt": "2026-11-17T08:00:00.000Z"
         },
         {
           "id": "CBMimgJBVV95cUxNcFJ6a0dnT29CN3pEZ1BYak1TQzdoZXU3R0N5ai1nN2lMUzk5UWZrMm5oVnk0eUJ3R0s5Uk9TMXMyMlVtRWJP",
           "type": "news",
           "title": "Slay the Spire 2 Dread 가이드: 해금 조건 및 난이도 규칙",
           "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcFJ6a0dnT29CN3pEZ1BYak1TQzdoZXU3R0N5ai1nN2lMUzk5UWZrMm5oVnk0eUJ3R0s5Uk9TMXMyMlVtRWJPeEJLSHBsYzl4MVJZTXBLVGlyOUpvSDNiaTRfY2pvdGxEOHFtWnlGdHlROTNGakNVVE5NRW1ZSWZkMGNJMDBUd3NmM3I3bE83RTFCV1Q1MzVHRWRGbV9IcWZKQWtETkFmcGJkLTlGWmpfOVJxYUM4STRRNHlaejZfV0RkSTBSUXNLNGlaeGJpQy1EdF9ISGtHNjQ0a3JuaFhtaE0zM2FZaXo5UmhEMzNJRFlnYTFVdXQ5UGRvOVM2aW95RHRZRWlVbzFselhiaWFWbWFWdTJidUx2Y2c?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-16T08:00:00.000Z"
+        },
+        {
+          "id": "CBMijgJBVV95cUxQWW1GSnZrV0pPeG1JTmdUVHZkUW1PSXIzSVZQdkZGYWVjWmhmWFRlVmRIQl9IUmoxeE5kdkQ5eUpaTnc3bTlq",
+          "type": "news",
+          "title": "Slay the Spire 2 Blitz 가이드: 해금 조건 및 모드 규칙",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWW1GSnZrV0pPeG1JTmdUVHZkUW1PSXIzSVZQdkZGYWVjWmhmWFRlVmRIQl9IUmoxeE5kdkQ5eUpaTnc3bTlqZ0pLNS1Fb3JoNE1CUDlweDVXVGhFWnZBU0ltOHdLM2VVRW9KT3hoU0lkbXVnS3otQy1pT0h2R2lkX1U4Mml1TVNkRHYxRHdHRHpCd3pueFU1MGRlVXpXYVVWV0FLRXlzQ1JZNUlUM0VnX1pUMW5iVzNNdk1ZczQzdjhIblFFbGFMN3o3RGlDdFhvMk1HQmRZcVFrTEFHaktyYUpYd0RzdHVmeDlGU1hySHhxOFp0VU0tU3ZnNjFTdkE2eFFiVnI0UUNwZExLVlE?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-16T08:00:00.000Z"
         },
@@ -8579,13 +8571,21 @@
     },
     "steam-881020": {
       "query": "\"Granblue Fantasy: Relink\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMikAFBVV95cUxPUS1ybHZQd3JRbTl2emQxUWVVWER5eU81WS1GYjVUWUlrLUhZb0NvelRVWDRPdi1VakFpb3I0dER0T3MwaFFS",
+          "type": "news",
+          "title": "Granblue Fantasy: Relink - Endless Ragnarok 트로피 - PS4",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUS1ybHZQd3JRbTl2emQxUWVVWER5eU81WS1GYjVUWUlrLUhZb0NvelRVWDRPdi1VakFpb3I0dER0T3MwaFFSY2N5NVpldHdsOF9ocF9MQVM1MkdyYVJlVmVudDllLUFMdU8xdVpPTlc5aEZEcW9yV1diSVcwZUE3TE5kekI0eDFudTNhc1h6d1Y?oc=5",
+          "source": "Exophase",
+          "publishedAt": "2026-11-30T07:05:11.000Z"
+        },
         {
           "id": "youtube-eHIb3T8jSXk",
           "type": "video",
@@ -8595,14 +8595,6 @@
           "publishedAt": "2026-11-27T21:15:41.343Z",
           "thumbnail": "https://i.ytimg.com/vi/eHIb3T8jSXk/hq720_custom_3.jpg?sqp=CIDop9gG-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvMY&rs=AOn4CLAz5-d3R5CeYelHDbMGm_zCGZOyPw",
           "relativeTime": "7분 전"
-        },
-        {
-          "id": "CBMikAFBVV95cUxPUS1ybHZQd3JRbTl2emQxUWVVWER5eU81WS1GYjVUWUlrLUhZb0NvelRVWDRPdi1VakFpb3I0dER0T3MwaFFS",
-          "type": "news",
-          "title": "Granblue Fantasy: Relink - Endless Ragnarok 트로피 - PS4",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUS1ybHZQd3JRbTl2emQxUWVVWER5eU81WS1GYjVUWUlrLUhZb0NvelRVWDRPdi1VakFpb3I0dER0T3MwaFFSY2N5NVpldHdsOF9ocF9MQVM1MkdyYVJlVmVudDllLUFMdU8xdVpPTlc5aEZEcW9yV1diSVcwZUE3TE5kekI0eDFudTNhc1h6d1Y?oc=5",
-          "source": "Exophase",
-          "publishedAt": "2026-11-15T12:00:15.000Z"
         }
       ]
     },
@@ -8622,7 +8614,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -8661,7 +8653,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -8726,11 +8718,11 @@
     },
     "steam-2357570": {
       "query": "\"Overwatch®\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -8750,14 +8742,6 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HU2lXeGRxd3VpU21HT1l5R3BtWXdsb3Q1ZWwyYUpyS1VoUUdnV2V2cjVaRUlRWld2Q2RjVFdzSDRKbFVfTUd6dEtUcVVqVkpkN2hBaEVlVDVlNnFl?oc=5",
           "source": "게임메카",
           "publishedAt": "2026-11-20T12:02:38.000Z"
-        },
-        {
-          "id": "CBMiREFVX3lxTE5GXy1idmFMVWRNVFZ0VFpNSkxXR0NudVhmQ0c1V3NJVWk0cjNLbjNpS1NDcW5vY2JkMk95R1M2VjV5NV9l",
-          "type": "news",
-          "title": "Overwatch: 가이드 & 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5GXy1idmFMVWRNVFZ0VFpNSkxXR0NudVhmQ0c1V3NJVWk0cjNLbjNpS1NDcW5vY2JkMk95R1M2VjV5NV9l?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-13T08:00:00.000Z"
         },
         {
           "id": "youtube-PsliWyj7IY8",
@@ -8812,11 +8796,11 @@
     },
     "steam-2507950": {
       "query": "\"Delta Force\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -8856,19 +8840,19 @@
           "relativeTime": "2주 전"
         },
         {
-          "id": "CBMixwFBVV95cUxNdzNnWnZpVTV4eTZOOVRETkdlY0RLUm01cm1vSHZ0OUpiMXJmcU9uTVE2R0ROdjNCU2RHbnB3Nk14UDh5WTMz",
-          "type": "news",
-          "title": "Delta Force Weekend Select 가이드: 토큰 획득부터 Gear Ticket 및 무기 교환까지",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzNnWnZpVTV4eTZOOVRETkdlY0RLUm01cm1vSHZ0OUpiMXJmcU9uTVE2R0ROdjNCU2RHbnB3Nk14UDh5WTMzZ1QzRmJIaUp5WnMzdE9jM3hHS21QUDYzOWZyWHRObHREeTQ4MTBYRm5sWHBzMmNaUzRjNkFGUlNodmZCaEpWT3M5d1E1Vk5PRnMtZ1U0VTRxZXhaQVFnOVN2OS10M2lzZVhFTzdNZ0NtRUFabWpGVWo3RE1zUDdyRzcxcHA4VTJj?oc=5",
-          "source": "MMOEXP",
-          "publishedAt": "2026-11-11T08:00:00.000Z"
-        },
-        {
           "id": "CBMi_wFBVV95cUxObkgySHBwaEZYZUZZRDduYWluOHNDOUVfdzBHR1lKdl9hY3FPVk9KaW9CZHRlRDRDaTlsOGVCQUZtNDB2Rjgz",
           "type": "news",
           "title": "Delta Force Brakkesh Token 가이드: 토큰 획득 및 사용법",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxObkgySHBwaEZYZUZZRDduYWluOHNDOUVfdzBHR1lKdl9hY3FPVk9KaW9CZHRlRDRDaTlsOGVCQUZtNDB2RjgzSlNvWW54V29yWTN1MzdlYm9MZ2d1Sl9IVnlUZE5BRUp4U3J1Y25KSl9TVDRtQVF6UXozaWlJZU5NVExOMHRBN01aT01iRTFIS0JTb0JVc0FXWHJSSkdrTlI2aVJSR3JyLU5uRlB5NEFiTjZfazdiR0VVMnhOZWhQa25peVA3S0V0M3pXd1JsX1BGb0tfa2ZIdk1ySW5hVXFuS1B6ajRka1paWnJXdGYwRkp3WUxUN3oxMmw4eTN1QTg?oc=5",
           "source": "games.gg",
+          "publishedAt": "2026-11-11T08:00:00.000Z"
+        },
+        {
+          "id": "CBMixwFBVV95cUxNdzNnWnZpVTV4eTZOOVRETkdlY0RLUm01cm1vSHZ0OUpiMXJmcU9uTVE2R0ROdjNCU2RHbnB3Nk14UDh5WTMz",
+          "type": "news",
+          "title": "Delta Force Weekend Select 가이드: 토큰 획득부터 Gear Ticket 및 무기 교환까지",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzNnWnZpVTV4eTZOOVRETkdlY0RLUm01cm1vSHZ0OUpiMXJmcU9uTVE2R0ROdjNCU2RHbnB3Nk14UDh5WTMzZ1QzRmJIaUp5WnMzdE9jM3hHS21QUDYzOWZyWHRObHREeTQ4MTBYRm5sWHBzMmNaUzRjNkFGUlNodmZCaEpWT3M5d1E1Vk5PRnMtZ1U0VTRxZXhaQVFnOVN2OS10M2lzZVhFTzdNZ0NtRUFabWpGVWo3RE1zUDdyRzcxcHA4VTJj?oc=5",
+          "source": "MMOEXP",
           "publishedAt": "2026-11-11T08:00:00.000Z"
         },
         {
@@ -8880,14 +8864,6 @@
           "publishedAt": "2026-11-11T08:00:00.000Z"
         },
         {
-          "id": "CBMi3AFBVV95cUxQOVdSVnJtOGQ2cm5LX0lTdm8xQk1RcnlUdU9WOGNBWlUxM05HbWFRV2lZTzNuUVNNUnljUDl6amVGdXZ6SFRw",
-          "type": "news",
-          "title": "Delta Force Martelo 가이드: 스킬 및 활용법",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVdSVnJtOGQ2cm5LX0lTdm8xQk1RcnlUdU9WOGNBWlUxM05HbWFRV2lZTzNuUVNNUnljUDl6amVGdXZ6SFRwLXVBMEZ3ZjZxQTJpYzNuSjZEV2YzTmc4Y2ZFRHYxQjM3NUUzYlBkdklDNG5mdjNRdlhhZzloSURiZFFmNFBwcWdMNjhCOGRSWkRVdGowQnozQ2l5SGVtbVBqNnpWMjAwczVoZUo2VExqS1lSMzBWblhXWEdsbFRBYnFVWDNIektBQ2VLVnZ3UEhwR1ctQXR3LXNLajZO?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-10T08:00:00.000Z"
-        },
-        {
           "id": "CBMi9wFBVV95cUxOVmxLbVdlT2Vza0FuWGRxQ2VkTVFiU0R1cXVkN2l2VllqZi1LeDRnckhfVW5pVVU2WDd5N3g4a08xR3hmNUYz",
           "type": "news",
           "title": "Delta Force 탄약 가이드: .300BLK TIV, CINDER 등 핵심 정리",
@@ -8896,10 +8872,18 @@
           "publishedAt": "2026-11-10T08:00:00.000Z"
         },
         {
-          "id": "CBMilwJBVV95cUxONUdpc0l2TU10NnRRQkV3Q3NybzRNNjYyZG9yTFo5cjVOUUZKX2xsRHhDSVpVSHJLeGUxdTQ4QWhnZnloUjQy",
+          "id": "CBMi3AFBVV95cUxQOVdSVnJtOGQ2cm5LX0lTdm8xQk1RcnlUdU9WOGNBWlUxM05HbWFRV2lZTzNuUVNNUnljUDl6amVGdXZ6SFRw",
           "type": "news",
-          "title": "Delta Force Loading Plans 가이드: 탄약 시퀀스 설정 및 교체",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxONUdpc0l2TU10NnRRQkV3Q3NybzRNNjYyZG9yTFo5cjVOUUZKX2xsRHhDSVpVSHJLeGUxdTQ4QWhnZnloUjQyeFVwTnFEMERseFlWVE5rOUtMVFJaT1R2U1JSdExqNzluelFRQ1pUd2FpSXhhdmFQZVM2cjF3SUo5RlJxR2EwYzZkMnAyM010OS1id0w4eW9lM0ozOGNEWXplM2NpSmtPNW5QdTJtOEMtemk2Tzhfb0Z1clRTMmZMc293LU9xbi1MUUN6bUNLTVFzZzFkSEtsXzBfbGVIZVlMc1ZvSWExbUxGRHdORk5TNEUyRzBPZEN1dl80c2pmYTFkSzRrVEo3OUd5Rk5HZzQwNnJDNlZTcm8?oc=5",
+          "title": "Delta Force Martelo 가이드: 스킬 및 활용법",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVdSVnJtOGQ2cm5LX0lTdm8xQk1RcnlUdU9WOGNBWlUxM05HbWFRV2lZTzNuUVNNUnljUDl6amVGdXZ6SFRwLXVBMEZ3ZjZxQTJpYzNuSjZEV2YzTmc4Y2ZFRHYxQjM3NUUzYlBkdklDNG5mdjNRdlhhZzloSURiZFFmNFBwcWdMNjhCOGRSWkRVdGowQnozQ2l5SGVtbVBqNnpWMjAwczVoZUo2VExqS1lSMzBWblhXWEdsbFRBYnFVWDNIektBQ2VLVnZ3UEhwR1ctQXR3LXNLajZO?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-10T08:00:00.000Z"
+        },
+        {
+          "id": "CBMi8wFBVV95cUxOS3dGN0llWmFram5PeF9JWVdzczdiNGVJeTJub2lnT1hYZkhkMHgwNzdHSlY2Y2pldGhCbThhVHlkdlQ2cTIz",
+          "type": "news",
+          "title": "Delta Force Weekend Select 미션, 토큰 및 교환 가이드",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS3dGN0llWmFram5PeF9JWVdzczdiNGVJeTJub2lnT1hYZkhkMHgwNzdHSlY2Y2pldGhCbThhVHlkdlQ2cTIzZExIbzBsUndoZThqNWl5NlZURGU5d18tU0JJTEFxaWE3dlBsZWJRV2szRGxzS1dYczVsT3d1eThXTXpRbHRCMUFxTFRJUHVsUnpxODhUMnozV3NrVVVzNTV4VG9sUVhLUkxoVDNYRFl2TnZKbUhWMG90eVJvdGJ5SEpzZUhHYjktMFpIdnBLNHdKNWRIQW4zbzM3TzZUWm5SbVNiU1ZLeHp6Ujh5OUFSOTBkVk0?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-10T08:00:00.000Z"
         },
@@ -8949,10 +8933,10 @@
     "steam-2142790": {
       "query": "\"Fields of Mistria\" when:30d",
       "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "status": "partial-cache",
       "sources": {
-        "news": true,
-        "youtube": true
+        "news": false,
+        "youtube": false
       },
       "items": [
         {
@@ -9080,11 +9064,11 @@
     },
     "steam-3751950": {
       "query": "\"Assassin's Creed Black Flag Resynced\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -9132,7 +9116,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -9149,7 +9133,7 @@
     },
     "steam-3557620": {
       "query": "\"Blue Archive\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -9199,13 +9183,21 @@
     },
     "steam-2246340": {
       "query": "\"Monster Hunter Wilds\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
+        {
+          "id": "CBMinwFBVV95cUxQZ0hGSnZVeUowNFdRUlE3S2JxNkR2bUNfOE1WUzBWbzI4MGpXbkN5U1RJNGVKcUtZZnFycFh2cWtBVzZJR2ZT",
+          "type": "news",
+          "title": "Monster Hunter Wilds: Ascendance로 기본 게임의 지역이 더 생동감 있게 바뀔 수도 있다",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ0hGSnZVeUowNFdRUlE3S2JxNkR2bUNfOE1WUzBWbzI4MGpXbkN5U1RJNGVKcUtZZnFycFh2cWtBVzZJR2ZTV050aXZ3MEp1MWxuRkFHV0swOVE1cjBraWNSTGUwYVZVOHpVdjhFYXFNSjQxMDVHcmNWcERHenpacHctcTN0c3Z5Slo0NHI3NzdsOThmM3NRRGprcTZpMUU?oc=5",
+          "source": "Mezha.net",
+          "publishedAt": "2026-12-01T09:28:00.000Z"
+        },
         {
           "id": "youtube-dqP9hcLmFhY",
           "type": "video",
@@ -9266,13 +9258,21 @@
     },
     "steam-4435490": {
       "query": "\"Call of Duty®: Modern Warfare® 4\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMivgFBVV95cUxPMmFaQ2M1QkI3SGhhUkZzekNQVklTTUJydktsUU1PazVsVERiZERYM0NsaHBTQjM1TmZwQ0VOSkRTajJWS3c0",
+          "type": "event",
+          "title": "시즌 1 리로디드 업데이트에는 다음 내용이 추가됩니다. Call of Duty Modern Warfare 4 DMZ의 PvE 모드",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmFaQ2M1QkI3SGhhUkZzekNQVklTTUJydktsUU1PazVsVERiZERYM0NsaHBTQjM1TmZwQ0VOSkRTajJWS3c0N0lPLWJrNVluZ1dJTmdjNi1HZnpoM2todk1HMUZKSkV5Wk9RTmt3RUNxWS00RTRnZ3JIU3FDdXNsLUxKZU5GZGkxMDZNZEQ5eUtINTI0dFhZb3dhWnFDeU5LUTU1c2cwVHFuc3MzMFNLWVB0REJKb3lWNzFRcGln?oc=5",
+          "source": "GameGPU",
+          "publishedAt": "2026-12-02T10:12:18.000Z"
+        },
         {
           "id": "youtube-IP3il3QGpug",
           "type": "video",
@@ -9370,7 +9370,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -9451,7 +9451,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -9521,7 +9521,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -9542,7 +9542,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -9602,7 +9602,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -9700,7 +9700,7 @@
     },
     "steam-1903340": {
       "query": "\"Clair Obscur: Expedition 33\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -9747,7 +9747,7 @@
     },
     "steam-2129530": {
       "query": "\"REANIMAL\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -9776,7 +9776,7 @@
     },
     "steam-236390": {
       "query": "\"War Thunder\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -9812,18 +9812,18 @@
           "publishedAt": "2026-11-13T08:00:00.000Z"
         },
         {
-          "id": "CBMizwFBVV95cUxOdDJ3bmx6cXdsMGZGUGk1NkpyN3c1U2pNWTZCSWpHQ2wxNU00RW5CYXM5RDN0ZlZtV2lYYzd0ejUxaVhGTGYy",
-          "type": "news",
-          "title": "새로운 NVIDIA GeForce 621.14 드라이버는 War Thunder에 DLSS 5 기술을 추가합니다. Hogwarts Legacy",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDJ3bmx6cXdsMGZGUGk1NkpyN3c1U2pNWTZCSWpHQ2wxNU00RW5CYXM5RDN0ZlZtV2lYYzd0ejUxaVhGTGYyeGVKTG83NE5pSWVhYWxlZFAzUlRLRUVXc1Q0UGNscGVFeGUyeTNmR1E0U1Bua2hXSWlsRzRZQ1lZWnlDbG9KRWRxMWxRNk5HaUNBNk5Vd0lwdUJveGxTSFhkakRzSl9oQ0g0a2Q2dXBjUHBYcG9QVTlqV3BwZzdiQ1dGTXVLWkwzWllMbXZDOHM?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-11-04T19:40:16.000Z"
-        },
-        {
           "id": "CBMipgFBVV95cUxQVHNWS1hoa2tybDNrelE3RkNYMFBRelBSa3V6RzB6WlJ6QzVCb0djbW92V1piZXNmc0VaNWlUeVVjT0J0OFNH",
           "type": "news",
           "title": "War Thunder: DLSS 5를 적용한 GeForce RTX 50 시리즈 GPU 벤치마크",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHNWS1hoa2tybDNrelE3RkNYMFBRelBSa3V6RzB6WlJ6QzVCb0djbW92V1piZXNmc0VaNWlUeVVjT0J0OFNHSldoZHBtd19KQlJJQUU5UVVjcElfNzZXcVIxZk5ESjc3blJkZU5zWmlFTU50V2VPUmhHR1NsZGVoMUFNLVpCd2dyYjE2YjFQWmY2Rlg1bWQ2ZWZQcXhhaXRWMlhERFN3?oc=5",
+          "source": "GameGPU",
+          "publishedAt": "2026-11-04T08:00:00.000Z"
+        },
+        {
+          "id": "CBMizwFBVV95cUxOdDJ3bmx6cXdsMGZGUGk1NkpyN3c1U2pNWTZCSWpHQ2wxNU00RW5CYXM5RDN0ZlZtV2lYYzd0ejUxaVhGTGYy",
+          "type": "news",
+          "title": "새로운 NVIDIA GeForce 621.14 드라이버는 War Thunder에 DLSS 5 기술을 추가합니다. Hogwarts Legacy",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDJ3bmx6cXdsMGZGUGk1NkpyN3c1U2pNWTZCSWpHQ2wxNU00RW5CYXM5RDN0ZlZtV2lYYzd0ejUxaVhGTGYyeGVKTG83NE5pSWVhYWxlZFAzUlRLRUVXc1Q0UGNscGVFeGUyeTNmR1E0U1Bua2hXSWlsRzRZQ1lZWnlDbG9KRWRxMWxRNk5HaUNBNk5Vd0lwdUJveGxTSFhkakRzSl9oQ0g0a2Q2dXBjUHBYcG9QVTlqV3BwZzdiQ1dGTXVLWkwzWllMbXZDOHM?oc=5",
           "source": "GameGPU",
           "publishedAt": "2026-11-04T08:00:00.000Z"
         },
@@ -9942,7 +9942,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -9990,7 +9990,7 @@
     },
     "steam-2767030": {
       "query": "\"Marvel Rivals\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -10006,38 +10006,6 @@
           "publishedAt": "2026-11-29T18:39:55.089Z",
           "thumbnail": "https://i.ytimg.com/vi/RUBC9vBpPM0/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDZ4MwiH7UXPMeymMqvdT4FoolDwg",
           "relativeTime": "스트리밍 시간: 2시간 전"
-        },
-        {
-          "id": "CBMiiAJBVV95cUxQOFlDa2hqbGhScFBCVUFWaHJpa2RfZkVJWTRxN3ZLeFZ3YkdjZTFXRDNjMjR1VmNjMF9TdXJZN25GbGQ0UW1O",
-          "type": "news",
-          "title": "Marvel Rivals 가이드: Blood Hunt 모드 완벽 공략",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOFlDa2hqbGhScFBCVUFWaHJpa2RfZkVJWTRxN3ZLeFZ3YkdjZTFXRDNjMjR1VmNjMF9TdXJZN25GbGQ0UW1Oa05vT0U3aU9IdVFBbFlDTHowNmJacThkNXpIQkJ4UDlxMDZibUxudWpueHkyQ2F3U0F1MG0tZ0xYekNjdUdOMWg5bkhmZEFua1RUNVJ4YXdSNndTYV9uMHp6SDlYbmtMd1QwMzluNDB6Z01CZXhWNmxXcVdiQjRNcU9xeEctMUdWYjZLNFY2NWZOdFlPQmtVNXpHLVdWZ0lMaHVaTkctdGt5RFJjcl9pazVHTjQyWGtHX0k3ZmVrX1ljUzVVQlM0bDI?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-26T18:55:15.000Z"
-        },
-        {
-          "id": "CBMilwJBVV95cUxNX1RJQjZuTHBTbUZXUnh5d2FhcTU5bXdYQ1dDaUFLMmRxSzVhbkVoUDFmMTlqUFhvNTdDMkVhOHZ2RHpWWDBX",
-          "type": "event",
-          "title": "Marvel Rivals Season 11 버프 및 너프: 영웅 변경점 총정리",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNX1RJQjZuTHBTbUZXUnh5d2FhcTU5bXdYQ1dDaUFLMmRxSzVhbkVoUDFmMTlqUFhvNTdDMkVhOHZ2RHpWWDBXc3RrVjliQi1OdlYzV1BxVTh4a0VIY2tPNG1jaG81SWU0NVJ4WDBUdmRzVWIzZnBXOU41TFZudGQwdFRCaGt3cVZQaTlnQUdqb3NhVGJVVWdHY3BYMDBreGxkRzI5UzZ0V01XUm83QjlVUHUzQ2xlRklBaUdBbmZBNm11cW1yYXRsY3FDUWRBeFgzaUpjQVR3VHROMnpjNFd0SkdERFJzdTdfTlo3eTZZTWNRN3E0NEhzSHhYMXZHUVEycTgzYktmWk1MZWZMeDhJNUFtUklDc2s?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-26T18:54:49.000Z"
-        },
-        {
-          "id": "CBMijwJBVV95cUxOZXhvUXd1eUt1eVlNQVFtYlQ3M3JXell4cjZoZUZQaUFsWG9lZkViY09jTlpQR0ZwTEYzdjBZb2ZVTVplUy12",
-          "type": "event",
-          "title": "Marvel Rivals: Jeff's Superstar Search 이벤트 모든 별 위치 가이드",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZXhvUXd1eUt1eVlNQVFtYlQ3M3JXell4cjZoZUZQaUFsWG9lZkViY09jTlpQR0ZwTEYzdjBZb2ZVTVplUy12UHZsRElZS0U2d29KN2RPU2tzYUl3LTh2MUZDdEowd1BDZHhkOE5IZDBJa29IaXFDTjAtN3ZwbWJiOWlvd01KTDJkN2Y4VzhSVC1DZE4tNlVGeGlVUWF5dEstZzA2azNTY0MyNGd5SjZjY3BwN1lRV21mUmpZYmlyZVVBdWI3WmF1UjNjOW1ydV95cjhGWVA3ZXhiWGlEa3o5aUpaal9WemxMVzU2ckJPUm92SmowZVBQVnd3UGNoM19QSzV3VklkeHI2UFVjc0tv?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-26T18:52:29.000Z"
-        },
-        {
-          "id": "CBMimgFBVV95cUxQS1Ztc0drT3BPTW9oSHJwLTZBeWE3STNxX0JaV3RoLUVKdWoweG5xS1dLd01wLWx4SFl1ZTdqbmt0UHdYSzNf",
-          "type": "news",
-          "title": "Marvel Rivals, Doomsday 앞두고 인커전 포인트 맵 추가",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1Ztc0drT3BPTW9oSHJwLTZBeWE3STNxX0JaV3RoLUVKdWoweG5xS1dLd01wLWx4SFl1ZTdqbmt0UHdYSzNfRFJ3UmtyeERhVGd5dFFtQUtFZWRkVzdnSklYQzhMNE5ZUG5iVEhXOFRqMUFTM0syYWQyZDN2ZWFwYUhYN1NMMjRIWmYwR2NFNVAtRk9tUm5rWjF3?oc=5",
-          "source": "Mezha.net",
-          "publishedAt": "2026-11-25T08:29:00.000Z"
         },
         {
           "id": "youtube-bBUQOrPTS7g",
@@ -10064,8 +10032,8 @@
           "type": "news",
           "title": "Marvel Rivals: 1주년 출석 체크로 무료 유닛 1,900개 획득하는 방법",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0NYSHZYWHY1WThIQzdtQmF1enFUdUNLRGZVWmM2ZGhRdmU2eGlibWhwcTlyN1dyQ2RGZ1JReUdsd2h1LUFQSDZOSkJUS2ZmSEd1TkJjdGxZc0VEWmhSNlZidWZkbDdJV3VEM1M2amhlWlhSbkdXeTE3R2w2ekdrTG1xQkZvU1lqRGp1aHZDcnI2aTlEcFl0TlQtdWVIUms1ek5lYkY0aXVkUnNpelZz?oc=5",
-          "source": "MMOEXP",
-          "publishedAt": "2026-11-21T16:40:21.000Z"
+          "source": "MMOexp",
+          "publishedAt": "2026-11-21T08:00:00.000Z"
         },
         {
           "id": "youtube-EcKAQ4UNZlI",
@@ -10084,14 +10052,6 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSE85SXVTeE10ZW1jeHlRWEpGanh0TXl4ZVJuWGF4TUJXS2lkZFhOY0FwelFtTl93a0JGNUNWaFlPSUZkelNtMFNXaV9NOWM2a25mUDFtSHBRdGloYlA1dHBGdWk0RVl1XzY1VnZpUENvZGctWVNKWE1mNkVqNXBWVDRnUmM2SVFLbi1VNmJYclBXeVRtdmhfTGhHa1hLY0Fab0ExbE9Wc1dqenJFS05ZZmNKc0NNdGkyNVpLWjBaYndMMGJHeGpWX0J3?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-03T08:00:00.000Z"
-        },
-        {
-          "id": "CBMiygJBVV95cUxOUmljMWxwSE56NTh1aTM1WjFzQndCOEZhUWdfUnVTTW1MSk1IRG4zM3lvN0tScTF5N1NCLVBGWkEyM3lhMGVT",
-          "type": "news",
-          "title": "Marvel Rivals 모드 적용 가이드: 설치, 오류 해결 및 삭제 방법",
-          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOUmljMWxwSE56NTh1aTM1WjFzQndCOEZhUWdfUnVTTW1MSk1IRG4zM3lvN0tScTF5N1NCLVBGWkEyM3lhMGVTQVdVZF9rTlJ5NldoVy1HUnBXZms4QkZwSmtydDVlRE04dEFHSFdPOFM4YlUtWVJLcENteFZraEtya2ZaTU5jTERobFNMLUVCMmFJNzFqZXlKTUdhWVZBS3VBaHFZdlNzSkZPTWpCM1kzaVB5Ukw3Wl9uWFFNUDZUMVFzMjVNNlAycFJIR2JWVTY1eElDWmdDMnNZTkc2QTV2OVBod1lyaVBZSVdGWVBUTW5KSkppN1RHbFhFM19tNU9IMjdlTXJ6LXRFbzJOTW5yZV95eG8zVTduWnJzbUx2RVd3c1VaUE5RRUxqQmQ0dFQ5VEo5aWVmamNYaTNWdmRiYWtBR3F2NTFDQ2c?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-01T07:00:00.000Z"
         }
       ]
     },
@@ -10231,7 +10191,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -10384,11 +10344,11 @@
     },
     "steam-1621690": {
       "query": "\"Core Keeper\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -10467,7 +10427,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -10508,7 +10468,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -10569,7 +10529,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -10871,7 +10831,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -10981,7 +10941,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -11042,7 +11002,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -11193,7 +11153,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -11277,7 +11237,7 @@
     },
     "mobile-ios-6751222389": {
       "query": "\"NBA 덩크 시티\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -11333,6 +11293,14 @@
           "publishedAt": "2026-11-24T08:25:56.645Z",
           "thumbnail": "https://i.ytimg.com/vi/GbMQTbsas-Y/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAZiPgvCKyPKiNoQrF8ftp-2FATmA",
           "relativeTime": "스트리밍 시간: 6일 전"
+        },
+        {
+          "id": "CBMiXEFVX3lxTE94Q1hyNXh2NDlaWGxuRVY3VmV1RWhWTktlbVVFYmxTUTR0QVQ3bE83QXpjQjNhSkFUQ204X2ZjaUhKV1RqMVJZ",
+          "type": "video",
+          "title": "[NBA 덩크시티] 실험을 해봤어요. 센터의 박스아웃 버그영상.#덩크시티 #덩크시티다이너스티 #NBA덩크시티 #농구게임 #덩크시티버그 #박스아웃 #리바운드 #버그 #shorts",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Q1hyNXh2NDlaWGxuRVY3VmV1RWhWTktlbVVFYmxTUTR0QVQ3bE83QXpjQjNhSkFUQ204X2ZjaUhKV1RqMVJZSDI1ZjRnUk5zeTY4d2pwaU9tbFlt?oc=5",
+          "source": "YouTube",
+          "publishedAt": "2026-11-10T08:00:00.000Z"
         },
         {
           "id": "CBMiXEFVX3lxTE94Q1hyNXh2NDlaWGxuRVY3VmV1RWhWTktlbVVFYmxTUTR0QVQ3bE83QXpjQjNhSkFUQ204X2ZjaUhKV1RqMVJZ",
@@ -11440,7 +11408,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -11522,7 +11490,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -11547,7 +11515,7 @@
     },
     "mobile-ios-6741503079": {
       "query": "\"Pokémon Champions\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -11602,7 +11570,7 @@
     },
     "mobile-ios-6499562253": {
       "query": "\"드래곤빌리지3\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -11823,7 +11791,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -11844,7 +11812,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -11916,7 +11884,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -11957,7 +11925,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12047,7 +12015,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12178,7 +12146,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12239,7 +12207,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12260,7 +12228,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12299,7 +12267,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12361,7 +12329,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12398,13 +12366,21 @@
     },
     "mobile-ios-6739616715": {
       "query": "\"메이플 키우기\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMiakFVX3lxTE11OFpVWVljdlRCbC02bV81YUVaT1Fnb2VlRTVuZmVWNkROcUVZUVBOaEx2RnItTVBoUnlGSUs0MWszcldYaTd5",
+          "type": "news",
+          "title": "넥슨 天下! 템빨·메이플키우기, 양대 마켓 1위",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11OFpVWVljdlRCbC02bV81YUVaT1Fnb2VlRTVuZmVWNkROcUVZUVBOaEx2RnItTVBoUnlGSUs0MWszcldYaTd5bmZZemN6dVJReWdubTR5RlJETWFpQV9fNjQ2QVhMdjYyV2c?oc=5",
+          "source": "게임앤드",
+          "publishedAt": "2026-11-30T14:49:41.000Z"
+        },
         {
           "id": "youtube-JKKq3DIDJ24",
           "type": "video",
@@ -12414,6 +12390,14 @@
           "publishedAt": "2026-11-30T05:27:30.631Z",
           "thumbnail": "https://i.ytimg.com/vi/JKKq3DIDJ24/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvMY&rs=AOn4CLDSg4NtZv5e9v-mCawk9BOBPzyKTg",
           "relativeTime": "3시간 전"
+        },
+        {
+          "id": "CBMiakFVX3lxTE5VWDV6Wjh3T1RYSUdiaUQ5RDl4aTRBYWNYQzNEN3YtVk5JWnEzUzhCVXpuS0l4WU92cU81VTQ1QWxDVkhrWm5K",
+          "type": "news",
+          "title": "메이플 키우기, 레전드리 유물 3종 추가…인내의 숲도 등장",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VWDV6Wjh3T1RYSUdiaUQ5RDl4aTRBYWNYQzNEN3YtVk5JWnEzUzhCVXpuS0l4WU92cU81VTQ1QWxDVkhrWm5KY1NVb3FqTm1QdTBUM0dyRDlrenZHTndPeGJ2akEtQXFFTmfSAW5BVV95cUxQbGlsRXVJTThtYzVDNjAxYURwRTdyVXlURjVkUXR3ME45WTdMVzlOZktxMG5xdmlEeDlQNFFDTDd1NkVyZFZJejJBSV9xZFpEbjRXTC1yYTZQNnRRMHpwa044bWRETGRNZnZONkpOQQ?oc=5",
+          "source": "게임인",
+          "publishedAt": "2026-11-30T00:56:38.000Z"
         },
         {
           "id": "youtube-AMR8NF8oeIQ",
@@ -12442,6 +12426,14 @@
           "publishedAt": "2026-11-28T13:39:11.000Z"
         },
         {
+          "id": "CBMickFVX3lxTFB4Qy16eFhRTDh2bGs4MU5CWFRxLVNkUk9QZmRFdWo2VDN5eGZ5QUNqeUNoUlFubjFtTkpnMkktSzV4NUlTOW5n",
+          "type": "event",
+          "title": "[넥슨] '메이플 키우기', 신규 레전드리 유물 3종 추가 및 1주년 이벤트ㆍ '서든어택', 16:9 비율 최대 QHD 해상도 지원 ㆍ12월 18~20일 킨텍스 '2026 던파 페스티벌' ㆍ넥슨재단, 어린이재활병원 운영기금 3억원",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4Qy16eFhRTDh2bGs4MU5CWFRxLVNkUk9QZmRFdWo2VDN5eGZ5QUNqeUNoUlFubjFtTkpnMkktSzV4NUlTOW5nVUE0LVZpTUFiVzF1V1FzckxNLTFFMGV6dFh3aG54djcySXB6UWJwbTdxdw?oc=5",
+          "source": "웹이코노미",
+          "publishedAt": "2026-11-28T12:30:45.000Z"
+        },
+        {
           "id": "CBMibEFVX3lxTE1kQ2hLR09ReTJBaTkyaThQc2ZQaTg2WTBBVjJYSG8zTk9ydjdYcWwwbVMweGM5SThrNW84dGxDRl9OTUM3OThk",
           "type": "event",
           "title": "[11월 27일] 메이플 키우기, 신규 레전드리 유물 3종 업데이트 등 게임 업계 핫클립",
@@ -12458,36 +12450,12 @@
           "publishedAt": "2026-11-27T08:17:00.000Z"
         },
         {
-          "id": "CBMib0FVX3lxTE5OQnI0WnVaY2pmM2RzQWNUWVNXYWRHQ0MzLWVHOVhNVmdxVXFUWnJuTGRyVy01VzNwV2h5bTRYYUZyX3Z6ckRn",
+          "id": "CBMickFVX3lxTE1YWjNuWDQ2R2ZldGswWm9XWUJKbHRQZ002ZmNSZC1mNnBkZHBJVEVoUFRRV004d3lXUlBfcmVwakNIbDN5MWxH",
           "type": "news",
-          "title": "‘메이플 키우기’ 신규 레전드리 유물 3종 추가",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OQnI0WnVaY2pmM2RzQWNUWVNXYWRHQ0MzLWVHOVhNVmdxVXFUWnJuTGRyVy01VzNwV2h5bTRYYUZyX3Z6ckRnT1hQNkQ3REFyUU9PRWlMaXVwQl9ZT25iNFpYbUFsTGpleTR4Y0Qzaw?oc=5",
-          "source": "아이러브PC방",
-          "publishedAt": "2026-11-27T07:37:55.000Z"
-        },
-        {
-          "id": "CBMiVkFVX3lxTE8yQXlyejJYVVBzRkZkSUFMRGZaUV9VMUV1dXZUM0dxcjNhU01lcUF6cnNpcENYMkZVeVRiaVJiWlhLNUdVbnk5",
-          "type": "news",
-          "title": "넥슨 '메이플 키우기', 신규 레전드리 유물 3종 추가",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yQXlyejJYVVBzRkZkSUFMRGZaUV9VMUV1dXZUM0dxcjNhU01lcUF6cnNpcENYMkZVeVRiaVJiWlhLNUdVbnk5RHBoNzJCR3ZCR1VKb1Bn?oc=5",
-          "source": "지디넷코리아",
-          "publishedAt": "2026-11-27T07:15:01.000Z"
-        },
-        {
-          "id": "CBMibEFVX3lxTE16c3JmVE4wbXhqUkNvMmtQVXl1aWVsZldWUFp0X3YwbmxLRWNtaUV2OGxWeWRHbkcyaUxzb2VybUdCVDR1RUJ2",
-          "type": "news",
-          "title": "메이플 키우기에 인내의 숲 나왔다",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16c3JmVE4wbXhqUkNvMmtQVXl1aWVsZldWUFp0X3YwbmxLRWNtaUV2OGxWeWRHbkcyaUxzb2VybUdCVDR1RUJ2LWg2QjdEOWlHQjE2blU0eE9wbl9NUlc0Y21mamNxaGJ3MnFIRg?oc=5",
-          "source": "게임톡",
-          "publishedAt": "2026-11-27T04:20:45.000Z"
-        },
-        {
-          "id": "CBMibEFVX3lxTE8wSkU1UmNwd1JXcUxmUFRhUG90aGlEMVdHTV9UZlJSYVZkb2pfSEdaZ3p4U2c3Uk1YaUJJU1dUSWQ4c291ZkU2",
-          "type": "news",
-          "title": "넥슨, 메이플 키우기 성장 콘텐츠 확대…유물 3종·신규 마을 추가",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wSkU1UmNwd1JXcUxmUFRhUG90aGlEMVdHTV9UZlJSYVZkb2pfSEdaZ3p4U2c3Uk1YaUJJU1dUSWQ4c291ZkU2bmlJMEhDdEFTaGozWnZsWWQ2bFg5TFhwT25mMzd2SC04WmRvSQ?oc=5",
-          "source": "뉴스락",
-          "publishedAt": "2026-11-27T03:04:24.000Z"
+          "title": "넥슨 '메이플 키우기', 신규 레전드리 유물 3종 추가…1주년 기념 콘텐츠도",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YWjNuWDQ2R2ZldGswWm9XWUJKbHRQZ002ZmNSZC1mNnBkZHBJVEVoUFRRV004d3lXUlBfcmVwakNIbDN5MWxHempCNlVMYkhhTjZJLTE1YWJoWHlDQ3ZYRnB4MDZGVk1fRHNJWHVveWRzQQ?oc=5",
+          "source": "중앙이코노미뉴스",
+          "publishedAt": "2026-11-27T08:15:00.000Z"
         },
         {
           "id": "youtube-5cmktJ7VSzE",
@@ -12534,11 +12502,11 @@
     },
     "nintendo-70010000122824": {
       "query": "\"Splatoon Raiders\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12583,11 +12551,11 @@
     },
     "nintendo-70010000014724": {
       "query": "\"Hogwarts Legacy\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12615,28 +12583,12 @@
           "publishedAt": "2026-11-06T08:00:00.000Z"
         },
         {
-          "id": "CBMilwFBVV95cUxPVFg2cG9MeVVnT3RTU1ZzeFRFMHA5dzYzU0RJNW5SbjFWcE5hQmRmNWhabEhVd2hxeW1pNlFYZC10TjN1OUR1",
-          "type": "news",
-          "title": "Hogwarts Legacy, PC에서 Nvidia DLSS 5 그래픽 업그레이드 지원",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVFg2cG9MeVVnT3RTU1ZzeFRFMHA5dzYzU0RJNW5SbjFWcE5hQmRmNWhabEhVd2hxeW1pNlFYZC10TjN1OUR1Q1d5cHEwNW1BUUxvQ0tzS2QwenpkdDBNa19EaC12bGlJUnNTS2xobWd0U3ZPc2dxV3RobFB0WWVZcmlWNVFfZWdtMS1TcllWUEZKaF9abXRN?oc=5",
-          "source": "Mezha.net",
-          "publishedAt": "2026-11-05T08:00:00.000Z"
-        },
-        {
           "id": "CBMiqwFBVV95cUxPUEVBOVB4Y3VNcWZoOWJHeEdWUTdLMUJOMnlqVjQ0Tk1TaHUtcWRxX1k3VnlDTjROQndKRHo5SENmbkVMVmE4",
           "type": "news",
           "title": "DLSS 5인 Hogwarts Legacy 표준, 자연 및 영화 모드에서 비교",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUEVBOVB4Y3VNcWZoOWJHeEdWUTdLMUJOMnlqVjQ0Tk1TaHUtcWRxX1k3VnlDTjROQndKRHo5SENmbkVMVmE4Q2UxLWFmOEpYS1FMLXhRbFctdllNdUhmZ04tdFpsREtyVVhQalppVVFLMlhJcHd6c0h1MWY2cWZDZ25HWHdKZUtZbjFmZUppRUJVNV9VeFBoaDlWSDdFaHJBZEpMN1VvQ2pTN0k?oc=5",
           "source": "GameGPU",
           "publishedAt": "2026-11-05T08:00:00.000Z"
-        },
-        {
-          "id": "CBMizwFBVV95cUxOdDJ3bmx6cXdsMGZGUGk1NkpyN3c1U2pNWTZCSWpHQ2wxNU00RW5CYXM5RDN0ZlZtV2lYYzd0ejUxaVhGTGYy",
-          "type": "news",
-          "title": "새로운 NVIDIA GeForce 621.14 드라이버는 War Thunder에 DLSS 5 기술을 추가합니다. Hogwarts Legacy",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDJ3bmx6cXdsMGZGUGk1NkpyN3c1U2pNWTZCSWpHQ2wxNU00RW5CYXM5RDN0ZlZtV2lYYzd0ejUxaVhGTGYyeGVKTG83NE5pSWVhYWxlZFAzUlRLRUVXc1Q0UGNscGVFeGUyeTNmR1E0U1Bua2hXSWlsRzRZQ1lZWnlDbG9KRWRxMWxRNk5HaUNBNk5Vd0lwdUJveGxTSFhkakRzSl9oQ0g0a2Q2dXBjUHBYcG9QVTlqV3BwZzdiQ1dGTXVLWkwzWllMbXZDOHM?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-11-04T19:40:16.000Z"
         },
         {
           "id": "CBMitAFBVV95cUxOYWZXVjdiTEd1cGxNTXBPM0N6SHoxM2oyRGpiVXMtdlFzUTY3TmpKTzMyNEZfdG1uRGtnZ0w0MlF3YVZhdnFp",
@@ -12647,11 +12599,27 @@
           "publishedAt": "2026-11-04T08:00:00.000Z"
         },
         {
+          "id": "CBMizwFBVV95cUxOdDJ3bmx6cXdsMGZGUGk1NkpyN3c1U2pNWTZCSWpHQ2wxNU00RW5CYXM5RDN0ZlZtV2lYYzd0ejUxaVhGTGYy",
+          "type": "news",
+          "title": "새로운 NVIDIA GeForce 621.14 드라이버는 War Thunder에 DLSS 5 기술을 추가합니다. Hogwarts Legacy",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdDJ3bmx6cXdsMGZGUGk1NkpyN3c1U2pNWTZCSWpHQ2wxNU00RW5CYXM5RDN0ZlZtV2lYYzd0ejUxaVhGTGYyeGVKTG83NE5pSWVhYWxlZFAzUlRLRUVXc1Q0UGNscGVFeGUyeTNmR1E0U1Bua2hXSWlsRzRZQ1lZWnlDbG9KRWRxMWxRNk5HaUNBNk5Vd0lwdUJveGxTSFhkakRzSl9oQ0g0a2Q2dXBjUHBYcG9QVTlqV3BwZzdiQ1dGTXVLWkwzWllMbXZDOHM?oc=5",
+          "source": "GameGPU",
+          "publishedAt": "2026-11-04T08:00:00.000Z"
+        },
+        {
           "id": "CBMipwFBVV95cUxNb2dWMnd5OER1SnJqbzN1MzhlMUxmM185ZUpJZW1RNE4xNGJoZkpGRExGQlVSTkllQ28xSEVuLTZjSVY0elFf",
           "type": "news",
           "title": "Hogwarts Legacy, DLSS 5 뉴럴 렌더링 추가 11월 5일",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb2dWMnd5OER1SnJqbzN1MzhlMUxmM185ZUpJZW1RNE4xNGJoZkpGRExGQlVSTkllQ28xSEVuLTZjSVY0elFfSnNTSWFteE5lUy1xaUktclBKaGdKYW44YjNMNmluVVhiSnJMLV9lbnNGOXJUYkVuYTRrRjB3c3l2OTkwb1JMT3BOMjFoZW02bjlqSVR2YTZ0UEVwd1oxY0RhZVNxX1pFWQ?oc=5",
           "source": "NVIDIA",
+          "publishedAt": "2026-11-03T08:00:00.000Z"
+        },
+        {
+          "id": "CBMiqAFBVV95cUxQVGJ2U0FUZ3JjeTVEMmhNMFpYdVhQbUxTd1RWV29wNFM4V0Y0YTh0WVd0SDRWaXZQLUNFa0hKWEJNbVQ4aVFD",
+          "type": "event",
+          "title": "Hogwarts Legacy 11월 5일에 DLSS 5 지원이 포함된 업데이트가 제공될 예정입니다.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGJ2U0FUZ3JjeTVEMmhNMFpYdVhQbUxTd1RWV29wNFM4V0Y0YTh0WVd0SDRWaXZQLUNFa0hKWEJNbVQ4aVFDS3pDU0RrcE1VbE5qQkQtQmt3MGRLbHVXYnBMem1USm0tSE95WjNLTVp6dkk1RzV1b2FfalVHSXZ2LXVIYWE2MTlCbm9XN3pteGExRjJ3a193SzM3bHRfQUlDOVJ1UmpGU3E?oc=5",
+          "source": "GameGPU",
           "publishedAt": "2026-11-03T08:00:00.000Z"
         },
         {
@@ -12693,7 +12661,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12724,7 +12692,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12741,7 +12709,7 @@
     },
     "nintendo-70010000001367": {
       "query": "\"DOOM\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -12772,7 +12740,7 @@
           "title": "DOOM: The Dark Ages, 초기에는 Xbox 콘솔 독점 출시 계획 고려했었다",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcEVmRWJYOUI1elZjb3NaN2VTX0tSWl9abU1EVW4yek5zbm1aMER5ME1SZ3VmM05ReUdBUG5iWk5DUFpaNzJmNEhsUnVKWWZpZFBJbUpjWFRVN1pqU1lkcDU0NDZJdkFSSVZFbGVtaXdfMGlYUHpKR3ZPWVJ5eHdaQ29CUkhSY0xNMkRnQjU5Q2NuSWRpM3NLS0tvOGxtYTlNckRqTml2NDk1OUFvODdaNUY5MzItcmdzcDI4d0lXbklIcnNuS3JDSHV1V3FpUUxRb2cyZ08zbDdSdmM?oc=5",
           "source": "games.gg",
-          "publishedAt": "2026-11-23T16:07:26.000Z"
+          "publishedAt": "2026-11-23T08:00:00.000Z"
         },
         {
           "id": "CBMirgFBVV95cUxPajRXSy1hNUotQzFiRUNrZlFsY3RmM1BRbTQ4Wk51el9MTHA0NDdJakpNMk5LMENiUkxmWmNSZ3ZFbzBfdVJP",
@@ -12802,11 +12770,11 @@
     },
     "nintendo-70010000117352": {
       "query": "\"Leafy Corner\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
+      "status": "partial-cache",
       "sources": {
         "news": true,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12875,7 +12843,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -12983,7 +12951,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -13077,7 +13045,7 @@
     },
     "nintendo-70010000107421": {
       "query": "\"Pokémon Pokopia\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -13123,10 +13091,10 @@
     "nintendo-70010000095431": {
       "query": "\"Mario Kart World\" when:30d",
       "fetchedAt": "2026-12-01T01:54:40.847Z",
-      "status": "fresh",
+      "status": "partial-cache",
       "sources": {
-        "news": true,
-        "youtube": true
+        "news": false,
+        "youtube": false
       },
       "items": [
         {
@@ -13275,7 +13243,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -13466,7 +13434,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -13505,7 +13473,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -13607,7 +13575,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -13738,7 +13706,7 @@
       "fetchedAt": "2026-12-01T01:54:40.847Z",
       "status": "partial-cache",
       "sources": {
-        "news": true,
+        "news": false,
         "youtube": false
       },
       "items": [
@@ -13914,7 +13882,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -14036,7 +14004,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -14098,7 +14066,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -14125,7 +14093,7 @@
     },
     "the-classroom": {
       "query": "\"The Classroom\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
         "news": true,
@@ -14471,7 +14439,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -14534,7 +14502,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -14624,23 +14592,12 @@
     "fireboy-and-watergirl-4-the-crystal-temple": {
       "query": "\"Fireboy and Watergirl 4: The Crystal Temple\" when:30d",
       "fetchedAt": "2026-11-01T17:55:18.442Z",
-      "status": "partial-cache",
+      "status": "unavailable",
       "sources": {
         "news": false,
         "youtube": false
       },
-      "items": [
-        {
-          "id": "youtube-EsB4U7EcSZU",
-          "type": "video",
-          "title": "Fireboy and Watergirl 4 : The Crystal Temple - Flash Game",
-          "url": "https://www.youtube.com/watch?v=EsB4U7EcSZU",
-          "source": "Flash Player 32 Archive",
-          "publishedAt": "2026-08-03T18:14:45.512Z",
-          "thumbnail": "https://i.ytimg.com/vi/EsB4U7EcSZU/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLACISaTLcuv63qYDNNwxmr0gSr-ug",
-          "relativeTime": "3개월 전"
-        }
-      ]
+      "items": []
     },
     "papas-pancakeria": {
       "query": "\"Papa's Pancakeria\" when:30d",
@@ -14648,7 +14605,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -14952,7 +14909,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15046,7 +15003,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15201,7 +15158,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15243,7 +15200,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15306,7 +15263,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15502,7 +15459,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15586,7 +15543,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15679,7 +15636,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15710,7 +15667,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15866,7 +15823,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15939,7 +15896,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -15980,7 +15937,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16001,7 +15958,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16162,7 +16119,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16183,7 +16140,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16243,7 +16200,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16315,7 +16272,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16344,7 +16301,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16365,7 +16322,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16407,7 +16364,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16428,7 +16385,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16470,7 +16427,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16594,7 +16551,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16611,13 +16568,21 @@
     },
     "gears-of-war": {
       "query": "\"Gears of War\" when:30d",
-      "fetchedAt": "2026-11-30T08:10:07.809Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
-        "news": false,
+        "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMikgFBVV95cUxOOTBkck4tRFJJQ2pHMkRGZ2JqdmNmUnU4dDNaUW5yVnVMSVcweGprYjlZeGFTZ1VKRlg4S0UzLUlaMVVvajBu",
+          "type": "news",
+          "title": "Gears of War가 이제 Nintendo Switch에서 네이티브로 실행된다",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOTBkck4tRFJJQ2pHMkRGZ2JqdmNmUnU4dDNaUW5yVnVMSVcweGprYjlZeGFTZ1VKRlg4S0UzLUlaMVVvajBuTFd4Z1lVZV9IRVM0T3NGTEhObk1KUGQzQTA2aldBa1NvSV9ZZnVBWGNHdEpZMjNXX1R4a2JxcFhTRnplQzJZUGN2Rjg5Vm5FVzRyZw?oc=5",
+          "source": "Mezha.net",
+          "publishedAt": "2026-11-30T08:53:00.000Z"
+        },
         {
           "id": "CBMipgFBVV95cUxQSjhBeEdwbnlkQU9POXN6MWY1NGxEck1Gd1NzcFk5SE54ZEJFTDFMdkdjZ1pnQVZqeUV0bHotUjBlQkN6NTFW",
           "type": "news",
@@ -16643,14 +16608,6 @@
           "publishedAt": "2026-11-09T08:34:15.052Z",
           "thumbnail": "https://i.ytimg.com/vi/FbteyfetrWk/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBISFepsi8fFDMp1yvjhv1v97uAfQ",
           "relativeTime": "3주 전"
-        },
-        {
-          "id": "CBMi7gFBVV95cUxOYnpiZXJYQjM3UUJ2M0NUeTdzVkFuWDRFUmpvQ0l5LUp1U21UYWFfMi1qSkVXeUVoZ0xzRWQwdE83Rjl0N2Ns",
-          "type": "news",
-          "title": "Gears of War E-Day, 20주년 기념 클래식 Versus 모드 추가",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYnpiZXJYQjM3UUJ2M0NUeTdzVkFuWDRFUmpvQ0l5LUp1U21UYWFfMi1qSkVXeUVoZ0xzRWQwdE83Rjl0N2NsUHBzNHhhYzF3N3ZPcmx6NExEYVBxZlJyRms2UEJQcmhjZHk3Wnd0alg5LUhCYVRmUG1uVkh6RkZOQnFkQlg4Njk0ZEJhcHFLZFVRLTJqUGotTnd6YUhKNlJ5VDNMUjlzNUVvZ2M2SXllRHJLdDdHdUN2ZlhUWUp4d2ZmX0tvS3E1ay1UdURjdjUzM3gtTXJtTm9XX0hqelJUSkoyUy1kUG5lclZKMzBn?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-04T08:00:00.000Z"
         },
         {
           "id": "youtube-RfuwRAQJosA",
@@ -16691,22 +16648,6 @@
           "publishedAt": "2026-10-31T08:34:15.052Z",
           "thumbnail": "https://i.ytimg.com/vi/F6DPFaPrLhI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDaNPG2sBXoqPtbkmBvV9N5i40J3w",
           "relativeTime": "1개월 전"
-        },
-        {
-          "id": "CBMiWkFVX3lxTE1CZFQxa3N4N0t6dzZ1Mm9zT3I2T0NGTXpzV3RkSUVuLUJlMk14blp0eFpFb3dJYkk4U1Q4QnNKTEZuaHVMSEJk",
-          "type": "news",
-          "title": "Gears of War: E-Day 리뷰",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CZFQxa3N4N0t6dzZ1Mm9zT3I2T0NGTXpzV3RkSUVuLUJlMk14blp0eFpFb3dJYkk4U1Q4QnNKTEZuaHVMSEJkNm9XcDdrd09pX0V2R1hldHFIdw?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-10-30T07:00:00.000Z"
-        },
-        {
-          "id": "CBMikAFBVV95cUxQQnIyZTZPc2pZbTAzenRwSWtoelp5dE5oT1JTX0d4LUtDWjFwc0ZvZnVZWW85bmY0TllVcF8yT3dBWjhpSy0y",
-          "type": "event",
-          "title": "Gears of War: E-Day, Game Pass 출시 한 달 만에 400,000장 넘게 판매된 것으로 알려져",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQnIyZTZPc2pZbTAzenRwSWtoelp5dE5oT1JTX0d4LUtDWjFwc0ZvZnVZWW85bmY0TllVcF8yT3dBWjhpSy0ydUxYQ19TYVpBYjNWQkJsWEd3a05GTjFFWXZZdnpmcWdDWXVocU96a1pXNUN2SkM3WVR5TnhPWGNJR0NzZnh3MWRLYlFxQUdtQVk?oc=5",
-          "source": "Mezha.net",
-          "publishedAt": "2026-10-30T07:00:00.000Z"
         }
       ]
     },
@@ -16716,7 +16657,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16806,7 +16747,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16827,7 +16768,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -16991,7 +16932,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -17043,7 +16984,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -17070,13 +17011,21 @@
     },
     "mass-effect": {
       "query": "\"Mass Effect\" when:30d",
-      "fetchedAt": "2026-11-30T08:10:07.809Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
-        "news": false,
+        "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMiqAFBVV95cUxOQVJqbUNScXJ1RUNtVVNoNmRLVWdZRmZqRV9USTVKMEFxYWhCZlhsT3JRQkdDRWpseU5FMXpGbVNIaEc0cnhn",
+          "type": "news",
+          "title": "#SaveMassEffect 팬들, 2008년까지 거슬러 올라가는 BioWare 게시물 수백 건 복원",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVJqbUNScXJ1RUNtVVNoNmRLVWdZRmZqRV9USTVKMEFxYWhCZlhsT3JRQkdDRWpseU5FMXpGbVNIaEc0cnhnOWxPRFd5NjhhQ0ZyUjNLbV8wY05DNmMyQ3NNUEhGV3NfdEJHb1RncGlOUXVHNnpaSTVMSkk4cXBmNmZodFoya01kX0V4cGNqd1lXc1FwSzIzUnRLWG45NmxjNlFNUTk1SV8?oc=5",
+          "source": "Mezha.net",
+          "publishedAt": "2026-11-29T03:40:00.000Z"
+        },
         {
           "id": "youtube-qu3QS5SORyI",
           "type": "video",
@@ -17098,52 +17047,12 @@
           "relativeTime": "2주 전"
         },
         {
-          "id": "CBMiiAJBVV95cUxNbldrSTRZM1lyeGk1d3FGXzh0anFrNmw5dVRGajJPUjlvZmgxZkRYQTFoV2ZKUF8teEJkdlZsLUI2OUp3TWNL",
-          "type": "news",
-          "title": "Mass Effect 5와 Amazon 시리즈, 상호 보완 목적으로 기획",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbldrSTRZM1lyeGk1d3FGXzh0anFrNmw5dVRGajJPUjlvZmgxZkRYQTFoV2ZKUF8teEJkdlZsLUI2OUp3TWNLZFNBS01WNXhkS3Z4amxDYzFXVkc4d3B0ODZ2dXl6dl9wQnp6dDJNYXVUNmRfc3RFbUpjcGpaeFdza1gwdFdreHJ3WjZtMDROWGVOSTI0QWQ0ZncyUTNqZWFHRzliVG9VY2Q0bjJwNWV5SF92c3JoeEpLeHZVV3dXZ1Q3ZVQ1TzZDUGFPeXFaM3lGcHhnVVdwMVpQczRtTTRiTTdPMzVXaEtrN1J2S2Q0eThNdHJVQ1FFSWNRanVLdGo1Y0N0X1plUG0?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-11-09T08:00:00.000Z"
-        },
-        {
           "id": "CBMijgJBVV95cUxQbDhPRHo4cmFhNVFmbGxmUkN5Rmx6ckZ3bDdYc2FEOEpGUW80V3Fnc045Z3c0WHNKNVdJTXE4WVdCWkdkbG1H",
           "type": "news",
           "title": "Mass Effect 3 Multiplayer in Legendary Edition: 모드로 플레이하는 방법",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbDhPRHo4cmFhNVFmbGxmUkN5Rmx6ckZ3bDdYc2FEOEpGUW80V3Fnc045Z3c0WHNKNVdJTXE4WVdCWkdkbG1HZFZVYV93UE1meWJBVDhyUzdhQlN2amFfTGpIU2MxZkdWLTdXMGJIUVNnVkcxTVI5c1F4RHVWN0RUdGQ5VjZJd0tleFgxdHE3dm1zSUVhWW1fRUFCejVXZXJxaFpIS3RmU2wzUXhBWTFabU5qMmdFR01tNUc0SU1hTUxMN0plWlZLSWdrT0lVOTdDR2p2ZVozYndfYldjTEstYUdvckFqcThLS1hTcXpyWVNfaWFXRWpkQW5vYlFQWWhDSTIwOEd6UjZXb082TVE?oc=5",
           "source": "games.gg",
           "publishedAt": "2026-11-03T08:00:00.000Z"
-        },
-        {
-          "id": "CBMi1gFBVV95cUxOVXZYdEJSUkNJbmdySEFqRFNKaGZCbzJQVmFKMnlKZkpxcFBsdnBvcDhNQjE2ZnZ1bE9CNlR3T0VGR05nWTlY",
-          "type": "news",
-          "title": "EA의 Star Wars: Battlefront 3 투자로 차기 Mass Effect 취소",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVXZYdEJSUkNJbmdySEFqRFNKaGZCbzJQVmFKMnlKZkpxcFBsdnBvcDhNQjE2ZnZ1bE9CNlR3T0VGR05nWTlYd2NtUmhWNWl2ZF85aUF6aWRXUUFzQkxrZkV5cHdHQ3hwZ1RwWktZdUZZX3RjS1lma21LNWFYNXJNY2MybWM2VWNuVmVtdTB6d3k0ZWJPaE1ybzIzaEFRaEU0V0kwQmZzZkFaQi1oUmVvVWN6QThkMzhPcm9CSjg5bkRVSnROa1FwUkx1cU9kMlVGQmhSQ05B?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-10-31T07:00:00.000Z"
-        },
-        {
-          "id": "CBMiqwFBVV95cUxOQzNfOHNYOG52aHRsdmk3WWtUMTdocjJHMUdmUzFYNm5vRkpKZG8weFlObVFMQlZKY3dvS1lZRWEtYXlfVmdq",
-          "type": "news",
-          "title": "Hale과 Meer, BioWare의 행보와 Mass Effect의 미래를 비판",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzNfOHNYOG52aHRsdmk3WWtUMTdocjJHMUdmUzFYNm5vRkpKZG8weFlObVFMQlZKY3dvS1lZRWEtYXlfVmdqaFZ4ZzVjN2IzSEJHTmJoTXVHVW5qbWRoeGtPdWdBeWNyeTdoWlZQOUxkU050VFNyX3NEa203M1cyMXdSQy1UczMwR1YzcmFvdTVXQnB6YmluVkFZa1FmVlptVnZ1UU1WckJKdWs?oc=5",
-          "source": "Foro3D",
-          "publishedAt": "2026-10-29T07:00:00.000Z"
-        },
-        {
-          "id": "CBMigwJBVV95cUxQeTRVQlQxT1BCNGsteUkwUl9hUFBUNXlnLWJIQ2FucWtzdUhvdGF1amdQWFBleF90dXRqQk9FUmlDUUJwV1NJ",
-          "type": "news",
-          "title": "Mass Effect 5 작곡가, 20분 분량의 미공개 음악 공개",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQeTRVQlQxT1BCNGsteUkwUl9hUFBUNXlnLWJIQ2FucWtzdUhvdGF1amdQWFBleF90dXRqQk9FUmlDUUJwV1NJWHAxMUx3TTV5cjk2RDVuRXF3YUlfZU5PejVZZDN3TXVXajdhV0p5ZkFvVmNQZ3lPWU1pbWtpMndXQWx3QUtOeVVWR1AzOHhpSmhaUTZSUEdXeGtpS0RuY2liTUlDN2RMdFdCemxLZ1JlOHBRWXBjZUtQYktSbnViTFNIV2s2bzVaVng1Y3A0ZVo1UGpmeEZmU2hpUmFma09LYmxsNnRadVFZcU1OVnRCLVRqRnFNTWx3RThTZkhfekdBRHU0?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-10-27T07:00:00.000Z"
-        },
-        {
-          "id": "CBMiuwJBVV95cUxOTlZZQjRKN3FCNTVaUndGSzJCbFEwSXU1MjJ1REN4WGp4eDlXZUlrS0FYTk55NVNZSWp6ekF0cHlRU29PUGNz",
-          "type": "news",
-          "title": "취소된 Mass Effect 게임, 모든 선택 사항 추적할 예정이었다",
-          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOTlZZQjRKN3FCNTVaUndGSzJCbFEwSXU1MjJ1REN4WGp4eDlXZUlrS0FYTk55NVNZSWp6ekF0cHlRU29PUGNzX3g0X2NhRW5LZzNTQldaN2ZMckw2M19Rc01IX0gxdVl0WnV0bDhPX0RoaE5jZ2M5aThJQnZ1dS12ZVpnR2ZuZU1wRGMxRThhNGphQ0VSaUlYcXJSb2hCS2FLRUVzbGxTNEN3ZUxjUERLZXVIdGpTUldDWWR5WDAtVE5QTTFORXVqdTNiaUtRZzZqUnIzY0tRUXhRR1VRQmg0X0d5bWVrM1gzY0VZODU3TUJzbVhPRkl3b0JDOEh1Ti1zYm5zUmZRNWxtMS0tNUs4dEM4MXBzQ3FXSFRHcVd0Mm04NmNpSm9VLXFWMnkwanVQSDFvVzZfX2JqaG8?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-10-26T07:00:00.000Z"
         }
       ]
     },
@@ -17272,13 +17181,29 @@
     },
     "the-witcher": {
       "query": "\"The Witcher\" when:30d",
-      "fetchedAt": "2026-11-30T08:10:07.809Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
-        "news": false,
+        "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMingFBVV95cUxNZHE4dUxyTEdHdGdDYkc1YWIzanR4bFAwdXprcGRkM3JIZ2VsWHZIRDVnLTFBMVhSWVlOQjBFa1B1RkE0S2hT",
+          "type": "video",
+          "title": "The Witcher 3: Wild Hunt - 고품질 영상 및 분석",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHE4dUxyTEdHdGdDYkc1YWIzanR4bFAwdXprcGRkM3JIZ2VsWHZIRDVnLTFBMVhSWVlOQjBFa1B1RkE0S2hTdXpfdTNlbjB3Wks0VlpHMkZkbURmblRKWnNJaGoyVk1hRDVMZlBDZ3Z3emRaQ1NRUXp5bXEzZU9idW9pQWpaVXV3ZU1NdDR2Tl9iZzhhVWUySXdtZVB5UQ?oc=5",
+          "source": "GameGPU",
+          "publishedAt": "2026-12-01T01:01:02.000Z"
+        },
+        {
+          "id": "CBMisAFBVV95cUxNMVJzaThJczdtaDVRNzZuYXNPQjloQ3FLR3dSc2J5ZXhxWDBZS0twYVFnTDVBeGRpc3g0NjRHaXQxc1I4YjlE",
+          "type": "event",
+          "title": "The Witcher 3 그래픽 및 게임플레이 개선 사항이 포함된 대규모 패치가 적용되었습니다.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVJzaThJczdtaDVRNzZuYXNPQjloQ3FLR3dSc2J5ZXhxWDBZS0twYVFnTDVBeGRpc3g0NjRHaXQxc1I4YjlEdXRjUUlvRmtxM0stSElaaWJ0cUtpc0Z1SjJaQkJxdnVLTDgxVUI1STdLLUwzWHZKYWxUTHFOTE04dXFiWnVyUlBYaWlZVWJXcnNOazF4OGJoOGxabjhtZng4Zmt4a19kbGdlTnViOUIzSQ?oc=5",
+          "source": "GameGPU",
+          "publishedAt": "2026-11-27T11:37:42.000Z"
+        },
         {
           "id": "CBMivwFBVV95cUxQTU5jbldmaExXT04zcXdiLWlsWktCMDBrdDgzSTlLcml2cWlmQ3RZa0JEXzZsNnpoTGNyeUhETzNkcy1fSGJ5",
           "type": "news",
@@ -17288,52 +17213,12 @@
           "publishedAt": "2026-11-12T08:00:00.000Z"
         },
         {
-          "id": "CBMijAFBVV95cUxQcWxVQTg4VkRQeHByakxBNnhYa1lLZTNQSlJQMjNpUFR6UkhlbmtqTFREMW1GWlNFNHFrdDBmQ2FmSS1LVlFl",
+          "id": "CBMiqAFBVV95cUxQMDdjdVpPMzJmbDYxZUZKdHVIZnIyMHhWN1AwUGl4RnJVb1pHdy1Ua2ZfSWRjSm10bTlxTUpSRk1rWUlDWTEw",
           "type": "news",
-          "title": "CD Projekt Red, 신작 The Witcher 3 확장팩에서 AI로 게롤트 목소리 수정",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcWxVQTg4VkRQeHByakxBNnhYa1lLZTNQSlJQMjNpUFR6UkhlbmtqTFREMW1GWlNFNHFrdDBmQ2FmSS1LVlFlOFUwc1VscmdWdGQzSjB2Q0VJV2hwQzNlQVp6Z25ka2owWUhReTBXWTgzZXJLXzAzZmxXcVJQS3BxY3l4N0JjcUpZc3h3Tw?oc=5",
-          "source": "Mezha.net",
-          "publishedAt": "2026-11-11T14:52:00.000Z"
-        },
-        {
-          "id": "CBMiqwFBVV95cUxOWUtDWjVvN0N3ak13T3RDRDV2M29MVF9iaThkWk9UQ2Zwbkw2dm1LQmJUc3lZdkYxQ01FN0lLQmRvM2c0TVpx",
-          "type": "news",
-          "title": "Lecram 버전 10.8을 사용한 DLSS 5 2X가 완전히 새롭게 변모했습니다. The Witcher 3 알아볼 수 없을 정도로",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUtDWjVvN0N3ak13T3RDRDV2M29MVF9iaThkWk9UQ2Zwbkw2dm1LQmJUc3lZdkYxQ01FN0lLQmRvM2c0TVpxVkVUc3lKVkRLZzluTTBPbUtVeTdTUGY4LWVPUDdHVFhXWHRDbXFzaGFZU0tPRTlVWVhHU3duYXVIMXBZNUJPY29RVlA0ZGRxR2pJMWY3MWs1aS1GaDFMakJxTHhMM2dlbFdfN0U?oc=5",
+          "title": "The Witcher 3 DLSS 5와 레이 트레이싱에 대한 특이한 비교 자료를 받았습니다.",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMDdjdVpPMzJmbDYxZUZKdHVIZnIyMHhWN1AwUGl4RnJVb1pHdy1Ua2ZfSWRjSm10bTlxTUpSRk1rWUlDWTEwQTNsZHlFSnhmeDh0bVRXaVdpOXZBQ2F4UVQxTlVReU5JTmxUclViX19fMUU0U2hpQk1rX291cUJXS0d0YUNUaUduejB4UXpxMVV1ZzY5SmdqNjZnalVSQzk3Y2o1c19VdkU?oc=5",
           "source": "GameGPU",
-          "publishedAt": "2026-11-02T08:00:00.000Z"
-        },
-        {
-          "id": "CBMirgFBVV95cUxOM3VORHViS1hXXzJKd2paZl9tSmc5RHRWLWktWTlFblRqemxHeWlmd01JTWtVNVFoY3hfT1pjMGxIVzNtMllT",
-          "type": "news",
-          "title": "플레이어들이 DLSS 5를 테스트하고 있습니다. The Witcher 3 RTX 4070 및 RTX 5080 비디오 카드에서",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3VORHViS1hXXzJKd2paZl9tSmc5RHRWLWktWTlFblRqemxHeWlmd01JTWtVNVFoY3hfT1pjMGxIVzNtMllTdFYyeHBQTXVjQ3dMYXJDam83V3dhelU3RjFJVkZ4RHhpa2NzRVJmLTh0b1pNZDZFbEYzaFpLQUhJWVRGSXl0cV9hYWlDVUc1S0IwRXFzb01iYkcwSTkySmRqdmhPODRJQjFnaXEyWFE?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-10-29T07:00:00.000Z"
-        },
-        {
-          "id": "CBMirAFBVV95cUxOeV9DV1hnVVMxMWRSd1NUMGZFSm4yQmVTaXVIYW5iZTJqNjk0UGItSTkyOW94b1E0T0x6SGhtYjAtTHNEejlK",
-          "type": "news",
-          "title": "The Witcher 3 DLSS 5를 받았습니다. AMD Radeon RX 9060 XT는 최대 90 FPS를 제공합니다.",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeV9DV1hnVVMxMWRSd1NUMGZFSm4yQmVTaXVIYW5iZTJqNjk0UGItSTkyOW94b1E0T0x6SGhtYjAtTHNEejlKYWZYQVplWWZQVFRaUHZaQzlUY0JvUzNKV2dLZ2hDVzlCaHdCU0JvWkdMMGtaajg1U2xNQkpwdmhGaXgtdDFjdnlHWkRjSWVkSVRMSWhsOTI2UG1IU2U0aVo5d3JfX0xHTXlldlRs?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-10-28T07:00:00.000Z"
-        },
-        {
-          "id": "CBMi0AFBVV95cUxPU3lhODlCRkI0LXBiTGdaN0lKZmE3dTVLLW41U2oyenpVVEd4ck5nN1JiOVg2UHZDR1ozaXdOd2ZLWFFfWE5X",
-          "type": "news",
-          "title": "The Witcher 3 DLSS 5를 통해 실사에 가까운 그래픽을 구현하며, 더 위쳐 4에 대한 기대감을 한층 높입니다.",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU3lhODlCRkI0LXBiTGdaN0lKZmE3dTVLLW41U2oyenpVVEd4ck5nN1JiOVg2UHZDR1ozaXdOd2ZLWFFfWE5Xd0RjcG53U210Ujk2SzZyekxZNEZRUWdyODZOOGUtc2F0WkdDTlk0UUl4c1RmMTFUNlhqNHJhcHY1NlVHM2R2Q1ltV3pIS1RFNVRpbVp0TW9oSWl1ZTRlOGlZbmozT0xYc1h4ZFpDZDdqSm82UHl3bm5iOEN2Tll2WHdQcFpJdEh3dHNrWkozaGR6?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-10-26T07:00:00.000Z"
-        },
-        {
-          "id": "CBMirwFBVV95cUxPcWdPZ2Uwc0J0MmxPY19Kb3ExenhndE1pZUgyQU1mVDlSLXF3VFpSNXJVbzhSSWxNM29NWmxaU1QtTF9ncWRJ",
-          "type": "event",
-          "title": "Tales of the Witcher: Cintra, CDPR이 승인한 팬 확장팩으로 PS5에 출시",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWdPZ2Uwc0J0MmxPY19Kb3ExenhndE1pZUgyQU1mVDlSLXF3VFpSNXJVbzhSSWxNM29NWmxaU1QtTF9ncWRJUTMxa2o0NG5DUTZHbEl3X3prTjNULXRRdkZOLXBxT2Rid3VJekNDUDMyUlIxbXdEUUR3N2F1ZmN3dElGalIwYXNaTGx0SUtRODNaSWYyamltRkNLUVhXQWFBQlhXMTdYODQtUmh0OFFF?oc=5",
-          "source": "Foro3D",
-          "publishedAt": "2026-10-26T07:00:00.000Z"
+          "publishedAt": "2026-11-06T08:00:00.000Z"
         },
         {
           "id": "youtube-OlmuIckOX0c",
@@ -17393,7 +17278,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -17418,13 +17303,21 @@
     },
     "halo-3": {
       "query": "\"Halo 3\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
-        "news": false,
-        "youtube": true
+        "news": true,
+        "youtube": false
       },
       "items": [
+        {
+          "id": "CBMijAFBVV95cUxPcXl2c19QNjhDTWZNbWtaRVk2XzVQUzBWTll6N3BmTU9jUURkWkp6OFNzNW5xaGVRVHpxY05vdVJZWDZONlNX",
+          "type": "news",
+          "title": "팬이 오리지널 Xbox에서 Halo 3을 약 15 FPS로 실행하는 데 성공",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcXl2c19QNjhDTWZNbWtaRVk2XzVQUzBWTll6N3BmTU9jUURkWkp6OFNzNW5xaGVRVHpxY05vdVJZWDZONlNXaEZqLU43M3V5alpMOWM0eU5xZmw2ZENjUjdITU5zMHk0SFBoZTZ3b0FyZ0l4UmxBY0xGbThGQVRSY0Qybi05TWdITGNocg?oc=5",
+          "source": "Mezha.net",
+          "publishedAt": "2026-12-01T10:00:00.000Z"
+        },
         {
           "id": "youtube-zcjLrepGCWA",
           "type": "video",
@@ -17454,14 +17347,6 @@
           "publishedAt": "2026-11-01T02:23:18.949Z",
           "thumbnail": "https://i.ytimg.com/vi/kYNJzm-ZzbI/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLAZAK4zY31es4zkMGdSqzaXqkzMbw",
           "relativeTime": "1개월 전"
-        },
-        {
-          "id": "CBMimwJBVV95cUxQOHl2VzFtQ01UMUctR1JmeXd2Y2gwdjdsWUU4NW9NdFRaaEpTb3UtTlYzQ1h2UXBuejcxdW1UaTFYbjFXU1lR",
-          "type": "news",
-          "title": "Halo 3와 Fallout: New Vegas를 결합한 야심 찬 팬 프로젝트 공개",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQOHl2VzFtQ01UMUctR1JmeXd2Y2gwdjdsWUU4NW9NdFRaaEpTb3UtTlYzQ1h2UXBuejcxdW1UaTFYbjFXU1lROVkxbGRQcktXYU55ZkcwV3FwRkVfN1VSaVZzaE85SUZZZGFmcFpNTjFGZFk2NGsyUFRyamFqdERWbGF4X1FzTXZrTnhZalhkSGNydV9GUUJFS1VlZGdzT1UwTTlZdE14OXVYVmhfR01lODNyYW1mN2Q4Zjdob0dVTTZRbXpWblgxQlk5U3ZTaVVJU0dkVFgzR0RPcFF2aHlueHdGUHhwWFRtVXBIdDd5Z1lDT095Z21YSF8xc013ZjlUOFUtQ0JLbDQ1T05wUVE0ZllkbV8taUtrb0E4?oc=5",
-          "source": "games.gg",
-          "publishedAt": "2026-10-18T07:00:00.000Z"
         }
       ]
     },
@@ -17471,7 +17356,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -17514,13 +17399,21 @@
     },
     "skate": {
       "query": "\"Skate\" when:30d",
-      "fetchedAt": "2026-11-26T21:27:40.920Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
-        "news": false,
+        "news": true,
         "youtube": false
       },
       "items": [
+        {
+          "id": "CBMi7wFBVV95cUxNQ3ZMX0JuMkFkeWxZd3pOWDhqSjdWbzg5Z2NmaEtBUE91d1YzdWdFTUpJWWlWME0tUkFQQ0g5WHlSMWdpV25R",
+          "type": "event",
+          "title": "Skate., 0.33.1 업데이트 통해 신규 근접 음성 채팅 기능 추가 예정",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQ3ZMX0JuMkFkeWxZd3pOWDhqSjdWbzg5Z2NmaEtBUE91d1YzdWdFTUpJWWlWME0tUkFQQ0g5WHlSMWdpV25RbkdTRnJpU1JGbFl1QjJEVDBvSl82VGtSemNJLXB2NjN0UVI3T2phS21vbk5FLXZ0MUVVcld4WlpSb0hSVWxnZmNXdC0xWXVrLXhDVUx6RU4zcThKeUtURG5LQ3VKN0FqUmNTUkNFZDhqcFJVelEwRXhQMEdkalVzSzJCNWcxWlIxWEdPQUpZV2FqbU43TzY3UmJrOTU2Xy1icDlUX0drRzRzejBUNERWNA?oc=5",
+          "source": "games.gg",
+          "publishedAt": "2026-11-25T18:17:09.000Z"
+        },
         {
           "id": "youtube-LhLltmcestg",
           "type": "video",
@@ -17598,11 +17491,11 @@
     },
     "grand-theft-auto-iv": {
       "query": "\"Grand Theft Auto IV\" when:30d",
-      "fetchedAt": "2026-12-01T01:54:40.847Z",
+      "fetchedAt": "2026-12-02T10:46:49.291Z",
       "status": "partial-cache",
       "sources": {
-        "news": false,
-        "youtube": true
+        "news": true,
+        "youtube": false
       },
       "items": [
         {
@@ -17634,14 +17527,6 @@
           "relativeTime": "1개월 전"
         },
         {
-          "id": "CBMiygFBVV95cUxOR1VZekZZOU1JOW9PRnE4TkIwMzN2VnNSREZHdWFPZzE4VngtRlc4XzVmZDMtZDl3RUMxbFZUVFVEaTNoV1hy",
-          "type": "event",
-          "title": "Grand Theft Auto IV의 팬 제작 버전이 PlayStation 5 콘솔용으로 출시되었으며, 4K 해상도에서 60 FPS를 지원합니다.",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR1VZekZZOU1JOW9PRnE4TkIwMzN2VnNSREZHdWFPZzE4VngtRlc4XzVmZDMtZDl3RUMxbFZUVFVEaTNoV1hyWlFpNFhtcjI3cTF6a2dyMUNMYmpqZ3lBcjVucUwwS2RtRTZIWDZ0WXc3RHpkazd0eHFOeXA0Z1lWNTFqT2tkdzUzbVladVFnbm1UVW1QTG5GM0pZX2k5RDZsNXlRWWEyWjB0OHNtSjdkSFotNlpkRnd1UlNaVkkyX2pZckNPcWF3NnVn?oc=5",
-          "source": "GameGPU",
-          "publishedAt": "2026-10-24T07:00:00.000Z"
-        },
-        {
           "id": "youtube-O5Js1Qv25zM",
           "type": "video",
           "title": "Grand Theft Auto IV Review",
@@ -17659,7 +17544,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -17696,7 +17581,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -17817,7 +17702,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -17911,7 +17796,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -17960,7 +17845,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18095,7 +17980,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18184,7 +18069,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18205,7 +18090,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18281,7 +18166,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18360,7 +18245,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18397,7 +18282,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18666,7 +18551,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18771,7 +18656,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18851,7 +18736,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18893,7 +18778,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18924,7 +18809,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -18966,7 +18851,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19017,7 +18902,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19038,7 +18923,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19176,7 +19061,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19304,7 +19189,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19325,7 +19210,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19445,7 +19330,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19508,7 +19393,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19679,7 +19564,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19721,7 +19606,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19742,7 +19627,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -19889,7 +19774,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20019,7 +19904,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20081,7 +19966,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20207,7 +20092,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20265,7 +20150,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20312,7 +20197,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20409,7 +20294,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20448,7 +20333,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20519,7 +20404,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20561,7 +20446,7 @@
       "status": "partial-cache",
       "sources": {
         "news": false,
-        "youtube": true
+        "youtube": false
       },
       "items": [
         {
@@ -20679,14 +20564,24 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "stardew-valley",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
       "gameId": "lady-bug-donxu",
       "source": "youtube",
-      "error": "empty-parse"
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "stardew-valley",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "hades",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "elden-ring",
+      "source": "youtube",
+      "error": "fetch failed"
     },
     {
       "gameId": "portal-2",
@@ -20699,34 +20594,34 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "hades",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
       "gameId": "dead-cells",
       "source": "news",
       "error": "empty-parse"
     },
     {
-      "gameId": "elden-ring",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
       "gameId": "celeste",
       "source": "news",
       "error": "empty-parse"
     },
     {
-      "gameId": "celeste",
+      "gameId": "dead-cells",
       "source": "youtube",
-      "error": "empty-parse"
+      "error": "fetch failed"
     },
     {
-      "gameId": "hollow-knight",
+      "gameId": "portal-2",
       "source": "youtube",
-      "error": "empty-parse"
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "monster-hunter-world",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "celeste",
+      "source": "youtube",
+      "error": "fetch failed"
     },
     {
       "gameId": "baldurs-gate-3",
@@ -20734,12 +20629,32 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "dead-cells",
-      "source": "youtube",
+      "gameId": "hollow-knight",
+      "source": "news",
       "error": "empty-parse"
     },
     {
+      "gameId": "hollow-knight",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "baldurs-gate-3",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "cyberpunk-2077",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
       "gameId": "witcher-3",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "terraria",
       "source": "news",
       "error": "empty-parse"
     },
@@ -20749,12 +20664,27 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "red-dead-redemption-2",
+      "gameId": "terraria",
       "source": "youtube",
-      "error": "empty-parse"
+      "error": "fetch failed"
     },
     {
-      "gameId": "terraria",
+      "gameId": "red-dead-redemption-2",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "gta-v",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "minecraft",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "factorio",
       "source": "news",
       "error": "empty-parse"
     },
@@ -20764,18 +20694,8 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "terraria",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
       "gameId": "civilization-vi",
       "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "factorio",
-      "source": "youtube",
       "error": "empty-parse"
     },
     {
@@ -20784,9 +20704,24 @@
       "error": "empty-parse"
     },
     {
+      "gameId": "factorio",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "rimworld",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "cities-skylines",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
       "gameId": "civilization-vi",
       "source": "youtube",
-      "error": "empty-parse"
+      "error": "fetch failed"
     },
     {
       "gameId": "vampire-survivors",
@@ -20799,19 +20734,24 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "it-takes-two",
+      "gameId": "slay-the-spire",
       "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "overcooked-2",
-      "source": "news",
-      "error": "empty-parse"
+      "error": "fetch failed"
     },
     {
       "gameId": "palworld",
       "source": "youtube",
-      "error": "empty-parse"
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "dave-the-diver",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "vampire-survivors",
+      "source": "youtube",
+      "error": "fetch failed"
     },
     {
       "gameId": "left-4-dead-2",
@@ -20819,17 +20759,17 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "deep-rock-galactic",
+      "gameId": "overcooked-2",
       "source": "news",
       "error": "empty-parse"
     },
     {
-      "gameId": "vampire-survivors",
+      "gameId": "helldivers-2",
       "source": "youtube",
       "error": "fetch failed"
     },
     {
-      "gameId": "helldivers-2",
+      "gameId": "left-4-dead-2",
       "source": "youtube",
       "error": "fetch failed"
     },
@@ -20839,9 +20779,39 @@
       "error": "fetch failed"
     },
     {
+      "gameId": "it-takes-two",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "deep-rock-galactic",
+      "source": "news",
+      "error": "empty-parse"
+    },
+    {
+      "gameId": "phasmophobia",
+      "source": "news",
+      "error": "empty-parse"
+    },
+    {
+      "gameId": "deep-rock-galactic",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "phasmophobia",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
       "gameId": "apex-legends",
       "source": "youtube",
-      "error": "empty-parse"
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "valorant",
+      "source": "youtube",
+      "error": "fetch failed"
     },
     {
       "gameId": "overwatch-2",
@@ -20859,24 +20829,29 @@
       "error": "empty-parse"
     },
     {
+      "gameId": "overwatch-2",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
       "gameId": "final-fantasy-xiv",
       "source": "youtube",
-      "error": "empty-parse"
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "league-of-legends",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "lost-ark",
+      "source": "youtube",
+      "error": "fetch failed"
     },
     {
       "gameId": "starcraft-remastered",
       "source": "news",
       "error": "empty-parse"
-    },
-    {
-      "gameId": "overwatch-2",
-      "source": "youtube",
-      "error": "fetch failed"
-    },
-    {
-      "gameId": "lost-ark",
-      "source": "youtube",
-      "error": "fetch failed"
     },
     {
       "gameId": "warcraft-iii",
@@ -20884,7 +20859,22 @@
       "error": "empty-parse"
     },
     {
+      "gameId": "starcraft-remastered",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "warcraft-iii",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
       "gameId": "maplestory",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "diablo-ii-resurrected",
       "source": "youtube",
       "error": "fetch failed"
     },
@@ -20892,11 +20882,6 @@
       "gameId": "age-of-empires-ii-de",
       "source": "news",
       "error": "empty-parse"
-    },
-    {
-      "gameId": "starcraft-remastered",
-      "source": "youtube",
-      "error": "fetch failed"
     },
     {
       "gameId": "rollercoaster-tycoon-2",
@@ -20909,17 +20894,27 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "diablo-ii-resurrected",
-      "source": "youtube",
-      "error": "fetch failed"
-    },
-    {
       "gameId": "snow-bros",
       "source": "news",
       "error": "empty-parse"
     },
     {
-      "gameId": "warcraft-iii",
+      "gameId": "age-of-empires-ii-de",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "the-sims-4",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "rollercoaster-tycoon-2",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "snow-bros",
       "source": "youtube",
       "error": "fetch failed"
     },
@@ -20934,11 +20929,6 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "rollercoaster-tycoon-2",
-      "source": "youtube",
-      "error": "fetch failed"
-    },
-    {
       "gameId": "sonic-mania",
       "source": "news",
       "error": "empty-parse"
@@ -20949,19 +20939,14 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "crazy-arcade",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "snow-bros",
+      "gameId": "bubble-bobble",
       "source": "youtube",
-      "error": "empty-parse"
+      "error": "fetch failed"
     },
     {
-      "gameId": "gunbound",
-      "source": "news",
-      "error": "empty-parse"
+      "gameId": "metal-slug-3",
+      "source": "youtube",
+      "error": "fetch failed"
     },
     {
       "gameId": "sonic-mania",
@@ -20969,14 +20954,24 @@
       "error": "fetch failed"
     },
     {
-      "gameId": "katamari-damacy-reroll",
+      "gameId": "crazy-arcade",
       "source": "news",
       "error": "empty-parse"
     },
     {
-      "gameId": "bubble-bobble",
+      "gameId": "super-mario-world",
       "source": "youtube",
       "error": "fetch failed"
+    },
+    {
+      "gameId": "gunbound",
+      "source": "news",
+      "error": "empty-parse"
+    },
+    {
+      "gameId": "katamari-damacy-reroll",
+      "source": "news",
+      "error": "empty-parse"
     },
     {
       "gameId": "animal-crossing-new-horizons",
@@ -20984,9 +20979,9 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "zelda-breath-of-the-wild",
-      "source": "news",
-      "error": "empty-parse"
+      "gameId": "crazy-arcade",
+      "source": "youtube",
+      "error": "fetch failed"
     },
     {
       "gameId": "gunbound",
@@ -20994,13 +20989,23 @@
       "error": "fetch failed"
     },
     {
-      "gameId": "mario-kart-8-deluxe",
+      "gameId": "katamari-damacy-reroll",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "animal-crossing-new-horizons",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "zelda-breath-of-the-wild",
       "source": "news",
       "error": "empty-parse"
     },
     {
-      "gameId": "katamari-damacy-reroll",
-      "source": "youtube",
+      "gameId": "mario-kart-8-deluxe",
+      "source": "news",
       "error": "empty-parse"
     },
     {
@@ -21009,17 +21014,7 @@
       "error": "empty-parse"
     },
     {
-      "gameId": "animal-crossing-new-horizons",
-      "source": "youtube",
-      "error": "fetch failed"
-    },
-    {
       "gameId": "splatoon-3",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "tetris-effect",
       "source": "news",
       "error": "empty-parse"
     },
@@ -21029,143 +21024,33 @@
       "error": "fetch failed"
     },
     {
-      "gameId": "undertale",
+      "gameId": "mario-kart-8-deluxe",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "pokemon-scarlet-violet",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "splatoon-3",
+      "source": "youtube",
+      "error": "fetch failed"
+    },
+    {
+      "gameId": "tetris-effect",
       "source": "news",
       "error": "empty-parse"
     },
     {
       "gameId": "undertale",
-      "source": "youtube",
+      "source": "news",
       "error": "empty-parse"
     },
     {
       "gameId": "disco-elysium",
       "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "pokemon-scarlet-violet",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "outer-wilds",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "splatoon-3",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "tetris-effect",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "ori-and-the-will-of-the-wisps",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "sea-of-thieves",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "outer-wilds",
-      "source": "youtube",
-      "error": "fetch failed"
-    },
-    {
-      "gameId": "inscryption",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "subnautica",
-      "source": "youtube",
-      "error": "fetch failed"
-    },
-    {
-      "gameId": "the-binding-of-isaac-rebirth",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "ori-and-the-will-of-the-wisps",
-      "source": "youtube",
-      "error": "fetch failed"
-    },
-    {
-      "gameId": "return-of-the-obra-dinn",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "sea-of-thieves",
-      "source": "youtube",
-      "error": "fetch failed"
-    },
-    {
-      "gameId": "dont-starve-together",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "the-binding-of-isaac-rebirth",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "coffee-talk",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "unpacking",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "coffee-talk",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "forza-horizon-5",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "unpacking",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "paper-please",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "return-of-the-obra-dinn",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "super-mario-odyssey",
-      "source": "news",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "forza-horizon-5",
-      "source": "youtube",
-      "error": "empty-parse"
-    },
-    {
-      "gameId": "zelda-tears-of-the-kingdom",
-      "source": "youtube",
       "error": "empty-parse"
     }
   ]
